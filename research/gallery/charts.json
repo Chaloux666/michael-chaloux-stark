@@ -1,0 +1,292 @@
+{
+  "Q01": [
+    "Fixed diamond path weights",
+    "influence",
+    [
+      10,
+      21,
+      31
+    ],
+    [
+      "Path A",
+      "Path B",
+      "Total"
+    ]
+  ],
+  "Q02": [
+    "Sample maximum vs analytic bound",
+    "absolute error",
+    [
+      0.00994718394324351,
+      0.019894376841751583
+    ],
+    [
+      "Max sample",
+      "Bound"
+    ]
+  ],
+  "Q04": [
+    "Exact scalar configurations",
+    "cases",
+    [
+      375
+    ],
+    [
+      "Checked"
+    ]
+  ],
+  "Q05": [
+    "Tiny SAT enumeration",
+    "assignments",
+    [
+      16,
+      8
+    ],
+    [
+      "Global",
+      "Components"
+    ]
+  ],
+  "Q06": [
+    "Exact algebra checks",
+    "cases",
+    [
+      625
+    ],
+    [
+      "Checked"
+    ]
+  ],
+  "Q07": [
+    "Fixed mask example",
+    "changed bytes",
+    [
+      2,
+      1
+    ],
+    [
+      "Input",
+      "Output"
+    ]
+  ],
+  "Q15": [
+    "Toy value entries, projection excluded",
+    "entries",
+    [
+      9,
+      6
+    ],
+    [
+      "Dense",
+      "Latent"
+    ]
+  ],
+  "Q19": [
+    "Prefix reuse",
+    "positions",
+    [
+      2,
+      2
+    ],
+    [
+      "Reused",
+      "Invalidated"
+    ]
+  ],
+  "Q21": [
+    "Toy lineage loss",
+    "loss",
+    [
+      121,
+      0
+    ],
+    [
+      "Start",
+      "Final"
+    ]
+  ],
+  "Q22": [
+    "Selected historical tests",
+    "methods",
+    [
+      69
+    ],
+    [
+      "Passed"
+    ]
+  ],
+  "Q20": [
+    "Selected historical tests",
+    "methods",
+    [
+      11
+    ],
+    [
+      "Passed"
+    ]
+  ],
+  "Q25": [
+    "Local effect value, two attempts",
+    "value",
+    [
+      7,
+      0
+    ],
+    [
+      "First",
+      "Retry"
+    ]
+  ],
+  "Q28": [
+    "Toy score after one loss improves",
+    "score",
+    [
+      0,
+      1.6666666666666667
+    ],
+    [
+      "Before",
+      "After"
+    ]
+  ],
+  "Q41": [
+    "Ideal output A by phase",
+    "probability",
+    [
+      1,
+      0.5,
+      0
+    ],
+    [
+      "0°",
+      "90°",
+      "180°"
+    ]
+  ],
+  "F08": [
+    "Public spatial reference",
+    "candidates",
+    [
+      491520,
+      19240
+    ],
+    [
+      "Scan",
+      "Index"
+    ]
+  ],
+  "F12": [
+    "24 related corpora; shared reference",
+    "bytes",
+    [
+      197496,
+      3579,
+      200187
+    ],
+    [
+      "Base",
+      "Delta",
+      "With ref"
+    ]
+  ],
+  "N01": [
+    "Signed vs absolute-path bound",
+    "bound",
+    [
+      1,
+      5
+    ],
+    [
+      "Signed",
+      "Absolute paths"
+    ],
+    "Same scalar uncertainty in paths +3 and −2: the bound is 1 rather than 5. This is a toy example, not a general performance gain."
+  ],
+  "N02": [
+    "Typed graph validation",
+    "nodes",
+    [
+      3
+    ],
+    [
+      "Validated"
+    ],
+    "The three-node DAG validates; same-unit comparison is allowed, mixed units refused. Cycle, duplicate and missing-node controls pass."
+  ],
+  "N03": [
+    "Exhaustive signature",
+    "points",
+    [
+      8
+    ],
+    [
+      "Domain points"
+    ],
+    "All eight points modulo 8 give the same signature for the two equivalent expressions. An altered expression differs."
+  ],
+  "N04": [
+    "Gate outcomes",
+    "scenarios",
+    [
+      2,
+      1
+    ],
+    [
+      "Shadow",
+      "Local gate"
+    ],
+    "Missing evidence and a regression keep the candidate in shadow; the non-regressing candidate with supplied evidence passes a local gate. No external certification."
+  ],
+  "N05": [
+    "Deterministic seeded sample",
+    "bytes",
+    [
+      128
+    ],
+    [
+      "Generated"
+    ],
+    "Same seed gives the same digest; a second seed differs in this example. This does not establish statistical independence."
+  ],
+  "N06": [
+    "Failure-pattern controls",
+    "cases",
+    [
+      4,
+      1
+    ],
+    [
+      "Rejected",
+      "Accepted"
+    ],
+    "Empty suite, partial success, NaN and missing metric are rejected. One complete finite case is accepted."
+  ],
+  "N07": [
+    "Evidence decision examples",
+    "cases",
+    [
+      1,
+      1,
+      1
+    ],
+    [
+      "Open",
+      "Local",
+      "Flagged independent"
+    ],
+    "Three Boolean cases exercise status logic. The independent flag is supplied by the caller, not authenticated."
+  ],
+  "N08": [
+    "Pairwise interaction coverage",
+    "pairs",
+    [
+      3,
+      3
+    ],
+    [
+      "Observed",
+      "Missing"
+    ],
+    "Three of six pairs have observations. Pair coverage is not semantic correctness."
+  ]
+}

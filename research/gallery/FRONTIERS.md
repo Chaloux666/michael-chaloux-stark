@@ -37,3 +37,7 @@ How can a finite interaction atlas expose missing pairwise coverage? Enumerate u
 Sources: private corpus reports for SIGNED-CAUSAL v0.5, UNIFIED CAUSAL ATLAS v0.6, FFR-Ω v0.4 and Twin Control Plane v0.6.1, plus canonical modules SYS-012, SYS-013, SYS-016, SYS-017 and the 39-pattern register. Original replay is not performed in this cycle.
 
 Run `python -m lab.frontiers` and `python -m unittest discover -s tests -v`.
+
+## Verified public run
+
+[GitHub Actions 48118792742](https://github.com/Chaloux666/michael-chaloux-stark/actions/runs/48118792742): 33 test methods passed, all eight reference outputs emitted. [Exact recorded JSON](frontier-results.json). These are small synthetic examples, not historical replay or a performance competition.

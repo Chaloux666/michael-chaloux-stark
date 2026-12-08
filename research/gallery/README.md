@@ -4,7 +4,7 @@
 
 [Home](../../README.md) · [Interactive gallery](../../docs/gallery.html) · [Evidence](../EVIDENCE.md) · [New research](FRONTIERS.md)
 
-20 flagship entries, 52 expansion entries and 8 new research tracks. These are 80 presentation dossiers, not 80 independent inventions or validated products. Each has a dedicated SVG diagram and research question, mechanism, experiment, status and limits. Some share a reference model. Charts reproduce previously reported bounded reference results; conceptual diagrams are not measurements.
+20 flagship entries, 52 expansion entries and 8 new research tracks. These are 80 presentation dossiers, not 80 independent inventions or validated products. Each has a dedicated SVG diagram and research question, mechanism, experiment, status and limits. Some share a reference model. Twenty-four dossiers have numerical charts: sixteen from previously documented bounded results and eight from the new public reference campaign. Conceptual diagrams are not measurements. [Frozen new results](frontier-results.json) · [Chart data](charts.json).
 
 ## Flagship
 

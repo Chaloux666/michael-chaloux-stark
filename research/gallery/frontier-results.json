@@ -1,0 +1,62 @@
+{
+  "schema": "csu-frontiers-v1",
+  "source_commit": "aa035a38668e85da17077012329e152831b272fd",
+  "github_actions_run": 48118792742,
+  "results": {
+    "capital": {
+      "domain_points": 8,
+      "equivalent": true,
+      "negative_control": true
+    },
+    "evidence": {
+      "failed": "OPEN",
+      "identity_authenticated": false,
+      "independent_flag": "INDEPENDENT_REPRODUCTION_RECORDED",
+      "self_report": "LOCAL_OBSERVATION"
+    },
+    "failure": {
+      "accepted": 1,
+      "rejected": 4
+    },
+    "interaction": {
+      "missing": [
+        [
+          "A",
+          "D"
+        ],
+        [
+          "B",
+          "C"
+        ],
+        [
+          "C",
+          "D"
+        ]
+      ],
+      "observed_pairs": 3,
+      "possible_pairs": 6,
+      "semantic_quality_inferred": false
+    },
+    "seed": {
+      "different_seed_example": true,
+      "same_seed": true,
+      "samples": 128,
+      "sha256": "1f698e46159bb8a9622539490b9d104ea0c878f0a3faebcdabfcccbbf1c3d7fe"
+    },
+    "signed": {
+      "absolute_path_bound": 5,
+      "signed_bound": 1
+    },
+    "twin": {
+      "no_evidence": "SHADOW",
+      "paired_cases": 3,
+      "regression": "SHADOW",
+      "with_evidence": "LOCAL_GATE"
+    },
+    "typed_atlas": {
+      "mixed_unit": false,
+      "nodes": 3,
+      "same_unit": true
+    }
+  }
+}

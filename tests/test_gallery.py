@@ -20,6 +20,18 @@ class TestGallery(unittest.TestCase):
         html=(ROOT/"docs/gallery.html").read_text()
         embedded=json.loads(re.search(r"const rows=(.*?);\nconst \$=",html).group(1))
         self.assertEqual(embedded,json.loads((G/"catalog.json").read_text()))
+    def test_numeric_charts_and_frozen_results(self):
+        from lab.frontiers import campaign
+        frozen=json.loads((G/"frontier-results.json").read_text())
+        self.assertEqual(frozen["results"],campaign())
+        charts=json.loads((G/"charts.json").read_text())
+        self.assertEqual(len(charts),24)
+        html=(ROOT/"docs/gallery.html").read_text()
+        embedded=json.loads(re.search(r"const charts=(.*?);\n",html).group(1))
+        self.assertEqual(embedded,charts)
+        for key,c in charts.items():
+            self.assertEqual(len(c[2]),len(c[3]))
+            self.assertTrue((G/"graphics"/(key+".svg")).is_file())
     def test_links(self):
         for p in G.rglob("*.md"):
             for target in re.findall(r"\]\(([^)\n]+)\)",p.read_text()):
