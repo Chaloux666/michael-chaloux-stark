@@ -1,0 +1,268 @@
+[
+  {
+    "id": "P0-01",
+    "status": "CLOSED_CANDIDATE",
+    "subject": "Whole-tree audit",
+    "action": "Run path/hash, format, local links and inline JS checks for every tracked file in CI",
+    "acceptance": "Zero audit issues; full inventory emitted"
+  },
+  {
+    "id": "P0-02",
+    "status": "CLOSED_CANDIDATE",
+    "subject": "OR-set invalid state",
+    "action": "Validate direct construction, unique tags and observed tombstones",
+    "acceptance": "Malformed state rejected; existing ACI tests pass"
+  },
+  {
+    "id": "P0-03",
+    "status": "CLOSED_CANDIDATE",
+    "subject": "Optimization-mode checks",
+    "action": "Replace removable assert contracts in frontiers and test Python -O",
+    "acceptance": "Same checks execute under -O"
+  },
+  {
+    "id": "P0-04",
+    "status": "CLOSED_CANDIDATE",
+    "subject": "Lineage record types",
+    "action": "Reject Boolean losses and malformed rows",
+    "acceptance": "Negative controls plus deterministic replay"
+  },
+  {
+    "id": "P0-05",
+    "status": "OPEN",
+    "subject": "Historical manifest integrity",
+    "action": "Resolve 108 missing paths and 3 mismatches without rewriting original hashes",
+    "acceptance": "Original versions and anomalies individually reconciled"
+  },
+  {
+    "id": "P0-06",
+    "status": "BLOCKED",
+    "subject": "Publication rights",
+    "action": "Human owner selects license after dependency and ownership review",
+    "acceptance": "Explicit approval and per-artifact release record"
+  },
+  {
+    "id": "P0-07",
+    "status": "OPEN",
+    "subject": "Secrets and private content",
+    "action": "Review original archives and history before release; redact only copies",
+    "acceptance": "Authorized secret scan plus manual review"
+  },
+  {
+    "id": "P0-08",
+    "status": "OPEN",
+    "subject": "Lean verification",
+    "action": "Replay all historical Lean variants and inspect axioms",
+    "acceptance": "Pinned toolchain, theorem-level log and original source IDs"
+  },
+  {
+    "id": "P0-09",
+    "status": "OPEN",
+    "subject": "RIEMANN Ω24",
+    "action": "Resolve V11,V12,V16,V24 with independent certificates",
+    "acceptance": "Analytical premises and exact domain, not finite-only promotion"
+  },
+  {
+    "id": "P0-10",
+    "status": "OPEN",
+    "subject": "Root Guard",
+    "action": "Prove freshness against complete same-domain rollback",
+    "acceptance": "External independent anchor and failure injection"
+  },
+  {
+    "id": "P0-11",
+    "status": "OPEN",
+    "subject": "Historical code refinement",
+    "action": "Connect real ACI implementation to SMT model",
+    "acceptance": "Formal refinement or explicit remaining assumptions"
+  },
+  {
+    "id": "P0-12",
+    "status": "OPEN",
+    "subject": "360 contract federation",
+    "action": "Map original IDs to implementations and test evidence",
+    "acceptance": "No declaration promoted without executable binding"
+  },
+  {
+    "id": "P0-13",
+    "status": "OPEN",
+    "subject": "HTML browser qualification",
+    "action": "Render responsive pages in browser; accessibility and keyboard tests",
+    "acceptance": "Actual browser evidence and layout checks"
+  },
+  {
+    "id": "P0-14",
+    "status": "BLOCKED",
+    "subject": "GitHub Pages",
+    "action": "Enable hosting through repository administration",
+    "acceptance": "Human or authorized admin config and verified public URL"
+  },
+  {
+    "id": "P1-01",
+    "status": "CLOSED_CANDIDATE",
+    "subject": "Affine DAG research",
+    "action": "Extend fixed examples to 64 graphs, exact signed bounds and incremental updates",
+    "acceptance": "4096 corner checks and 192 equality checks"
+  },
+  {
+    "id": "P1-02",
+    "status": "CLOSED_CANDIDATE",
+    "subject": "Modular active grid",
+    "action": "Verify finite Newton grid and document proof scope",
+    "acceptance": "364 active points, triangularity and scaling checks"
+  },
+  {
+    "id": "P1-03",
+    "status": "CLOSED_CANDIDATE",
+    "subject": "IAAFT implementation",
+    "action": "Implement spectral/rank alternating projections",
+    "acceptance": "32 series, distribution exact, spectral error report"
+  },
+  {
+    "id": "P1-04",
+    "status": "OPEN",
+    "subject": "Native MORPH",
+    "action": "Compare end-to-end native latency at sparse/dense changes",
+    "acceptance": "Equal correctness, cold/warm CPU and memory"
+  },
+  {
+    "id": "P1-05",
+    "status": "OPEN",
+    "subject": "BITRACE nonlinear",
+    "action": "Derive interval Jacobian majorants for nonlinear models",
+    "acceptance": "Independent rational/interval check and held-out tubes"
+  },
+  {
+    "id": "P1-06",
+    "status": "OPEN",
+    "subject": "CAPUTO",
+    "action": "Uniform interval-certified SOE and full convolution comparator",
+    "acceptance": "Domain endpoints, tail, memory and CPU"
+  },
+  {
+    "id": "P1-07",
+    "status": "OPEN",
+    "subject": "Neural engines",
+    "action": "Qualify actual weights, tokenizer, native cache and fidelity",
+    "acceptance": "Authorized weights and matched full inference"
+  },
+  {
+    "id": "P1-08",
+    "status": "OPEN",
+    "subject": "QSAGA",
+    "action": "Real prequential held-out comparison at equal resources",
+    "acceptance": "Fixed baselines and negative regimes retained"
+  },
+  {
+    "id": "P1-09",
+    "status": "OPEN",
+    "subject": "Compression",
+    "action": "Compare Zstd/LZ4/dictionary, shifts, metadata and parent cost",
+    "acceptance": "All bytes and exact decode, time and RSS"
+  },
+  {
+    "id": "P1-10",
+    "status": "OPEN",
+    "subject": "FERO",
+    "action": "Crash between external effect and local receipt",
+    "acceptance": "Idempotent external fixture; no false rollback claim"
+  },
+  {
+    "id": "P1-11",
+    "status": "OPEN",
+    "subject": "Signals D4",
+    "action": "Calibrate IAAFT null ensemble and multiplicity",
+    "acceptance": "False-positive rate on reserved nulls; original negative retained"
+  },
+  {
+    "id": "P1-12",
+    "status": "OPEN",
+    "subject": "Coevolution",
+    "action": "Compare same model with and without CSU workflow",
+    "acceptance": "Held-out tasks, matched resources, blinded review"
+  },
+  {
+    "id": "P1-13",
+    "status": "OPEN",
+    "subject": "Photonics",
+    "action": "Simulate correlated noise and realistic component loss",
+    "acceptance": "Separate ideal model from hardware; calibration required"
+  },
+  {
+    "id": "P1-14",
+    "status": "OPEN",
+    "subject": "Original archive replay",
+    "action": "Expand 94 selected tests to every recoverable suite",
+    "acceptance": "Isolated versions and full logs; failures preserved"
+  },
+  {
+    "id": "P1-15",
+    "status": "OPEN",
+    "subject": "Unavailable originals",
+    "action": "Recover RELAY, MULTI-MOE, Math Toolkit, audio and OS/hub sources",
+    "acceptance": "Authorized bytes or explicit unavailable status"
+  },
+  {
+    "id": "P1-16",
+    "status": "OPEN",
+    "subject": "External literature",
+    "action": "Systematic prior-art review per contribution",
+    "acceptance": "Related work, precise novelty hypothesis and citations"
+  },
+  {
+    "id": "P1-17",
+    "status": "OPEN",
+    "subject": "Scientific publication",
+    "action": "Independent reviewer replication and manuscript review",
+    "acceptance": "Raw results, protocol, limitations and reviewer feedback"
+  },
+  {
+    "id": "P2-01",
+    "status": "OPEN",
+    "subject": "Project navigation",
+    "action": "Normalize overlapping category labels, add bilingual individual pages",
+    "acceptance": "Canonical IDs, no broken links, French/English parity"
+  },
+  {
+    "id": "P2-02",
+    "status": "OPEN",
+    "subject": "Chart provenance",
+    "action": "Tie all 24 prior charts to exact result keys and source revisions",
+    "acceptance": "Every displayed point mechanically reconciled"
+  },
+  {
+    "id": "P2-03",
+    "status": "OPEN",
+    "subject": "Historical visual/audio apps",
+    "action": "Restore Solar System, Fractal Engine and voice demos",
+    "acceptance": "Offline assets, licenses, rendering and functional tests"
+  },
+  {
+    "id": "P2-04",
+    "status": "OPEN",
+    "subject": "CI toolchain",
+    "action": "Review checkout action runtime warning and pin Python matrix",
+    "acceptance": "Supported action revision and 3.10–3.14 results"
+  },
+  {
+    "id": "P2-05",
+    "status": "OPEN",
+    "subject": "Release packaging",
+    "action": "Provide tagged public release and reproducible source archive",
+    "acceptance": "Manifest, changelog, version, license decision"
+  },
+  {
+    "id": "P2-06",
+    "status": "OPEN",
+    "subject": "Portfolio review",
+    "action": "Full line-by-line review of SIGMA, SIGMA-FRACTAL, cosmic-repo",
+    "acceptance": "Separate scope and preserved licenses"
+  },
+  {
+    "id": "P2-07",
+    "status": "OPEN",
+    "subject": "Public discovery",
+    "action": "Configure topics, hosted social preview and external announcement",
+    "acceptance": "Owner-approved settings, no fabricated engagement"
+  }
+]

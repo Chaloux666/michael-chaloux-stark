@@ -139,7 +139,7 @@ def verify_lineage(report):
         prev=None
         for row in rows:
             c=Candidate(**row["candidate"]);r=candidate_record(c)
-            if row["loss"]!=(c.weight-target)**2 or c.generation>=budget: return False
+            if type(row["loss"]) is not int or row["loss"]!=(c.weight-target)**2 or c.generation>=budget: return False
             if prev is None:
                 if c!=Candidate(start,"0"*64,0): return False
             else:

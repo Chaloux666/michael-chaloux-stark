@@ -21,3 +21,6 @@ jobs:
       - run: python3 -m lab.flagship
       - run: python3 -m lab.expansion
       - run: python3 -m lab.frontiers
+      - run: python3 -m lab.research_v2
+      - run: python3 -O -m unittest discover -s tests -p test_audit_fixes.py -v
+      - run: python3 -m lab.repo_audit

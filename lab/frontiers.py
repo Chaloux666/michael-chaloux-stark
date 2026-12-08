@@ -10,7 +10,7 @@ def signed():
     # Same uncertainty e appears through paths +3 and -2; cancellation is valid.
     a,b=Q(3),Q(-2)
     exact=abs(a+b);naive=abs(a)+abs(b)
-    assert all(abs((a+b)*e)<=exact for e in (Q(-1),Q(0),Q(1)))
+    if not (all(abs((a+b)*e)<=exact for e in (Q(-1),Q(0),Q(1)))):raise ValueError("reference contract failed")
     return {"signed_bound":int(exact),"absolute_path_bound":int(naive)}
 
 def validate_atlas(nodes,edges):
@@ -28,7 +28,7 @@ def validate_atlas(nodes,edges):
 def typed_atlas():
     nodes={"a":"bytes","b":"bytes","c":"seconds"}
     def comparable(a,b):return nodes[a]==nodes[b]
-    assert comparable("a","b") and not comparable("a","c")
+    if not (comparable("a","b") and not comparable("a","c")):raise ValueError("reference contract failed")
     return {"nodes":validate_atlas(list(nodes),[("a","b"),("b","c")]),"same_unit":True,"mixed_unit":False}
 
 def capital():
@@ -37,7 +37,7 @@ def capital():
     a=tuple((x*x+2*x+1)%mod for x in range(mod))
     b=tuple(((x+1)**2)%mod for x in range(mod))
     c=tuple((x*x+2*x+2)%mod for x in range(mod))
-    assert a==b and a!=c
+    if not (a==b and a!=c):raise ValueError("reference contract failed")
     return {"domain_points":mod,"equivalent":True,"negative_control":True}
 
 def gate_twin(control,candidate,evidence):
@@ -56,7 +56,7 @@ def fingerprint(seed):
 
 def seed():
     a,b,c=fingerprint(19),fingerprint(19),fingerprint(20)
-    assert a==b and a!=c
+    if not (a==b and a!=c):raise ValueError("reference contract failed")
     return {"samples":128,"same_seed":True,"different_seed_example":True,"sha256":a}
 
 def guard(total,passed,metric):
@@ -66,7 +66,7 @@ def guard(total,passed,metric):
 def failure():
     cases=[(0,0,1),(4,3,1),(4,4,float("nan")),(4,4,None),(4,4,1)]
     result=[guard(*x) for x in cases]
-    assert result==[False,False,False,False,True]
+    if not (result==[False,False,False,False,True]):raise ValueError("reference contract failed")
     return {"rejected":4,"accepted":1}
 
 def evidence_status(success,independent):
@@ -80,7 +80,7 @@ def interaction():
     pairs=set(combinations("ABCD",2))
     observed={("A","B"),("A","C"),("B","D")}
     missing=sorted(pairs-observed)
-    assert len(pairs)==6 and len(missing)==3
+    if not (len(pairs)==6 and len(missing)==3):raise ValueError("reference contract failed")
     return {"possible_pairs":6,"observed_pairs":3,"missing":missing,"semantic_quality_inferred":False}
 
 DEMOS={f.__name__:f for f in (signed,typed_atlas,capital,twin,seed,failure,evidence,interaction)}

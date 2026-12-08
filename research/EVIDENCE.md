@@ -34,3 +34,7 @@ Full Lean replay across historical variants; analytical obligations in RIEMANN Î
 ## How to challenge a claim
 
 Open an issue with exact statement, environment, data generator, comparator, budget, observed failure and reproduction command. A negative result is welcome and should be preserved.
+
+## New research campaign
+
+[Exact affine DAGs, modular active grid and IAAFT](studies/README.md). New public code, not historical replay. [Obligations and promotion gates](maintenance/README.md).

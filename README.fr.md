@@ -58,3 +58,7 @@ Le second banc compare l'index spatial à un balayage exhaustif, un mélange de 
 La [vitrine HTML](docs/index.html) fonctionne localement sans dépendance externe. Le document historique [Architecture Quantum-Fractale 12D et Processeur Photonique](Architecture%20Quantum-Fractale%2012D%20et%20Processeur%20Photonique.pdf) reste intact et n'est pas présenté comme un dispositif construit.
 
 Attribution humaine : Michael Chaloux Stark — PRC-Ω / CSU Lab. Assistance IA : ChatGPT (OpenAI), dont GPT-6.2 pour cette révision. [Droits et périmètre](RIGHTS.md).
+
+## Recherches et obligations actuelles
+
+[Trois nouvelles études reproductibles](research/studies/README.md) · [Registre ROOT des corrections et publications](research/maintenance/README.md). Le nouveau banc couvre les graphes affines signés, la grille de Newton modulaire et IAAFT. L'audit structurel porte sur tous les fichiers suivis. Les obligations historiques ouvertes restent visibles.

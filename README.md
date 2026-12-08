@@ -40,6 +40,12 @@ CSU–Ω explores how specialized computational components can cooperate under e
 
 This repository is the public research entrance. Historical implementations and private evidence are **not automatically released**. Public reference experiments are small, inspectable and clearly separated from the original research branches.
 
+## Current research and maintenance
+
+[Three research notes and new experiments](research/studies/README.md) · [ROOT obligations register](research/maintenance/README.md) · [Machine-readable backlog](research/maintenance/obligations.json)
+
+The current campaign expands signed affine error propagation, modular polynomial certification and IAAFT surrogate fidelity. Every tracked file is included in the automated structural audit. Open obligations remain visible; no claim of complete historical qualification.
+
 ## Research gallery — 80 individual dossiers
 
 [Explore every project page and graphic](research/gallery/README.md) · [Interactive gallery (HTML)](docs/gallery.html) · [Eight new research tracks](research/gallery/FRONTIERS.md)
@@ -99,6 +105,9 @@ python -m unittest discover -s tests -v
 python lab/reference.py
 python -m lab.experiments
 python -m lab.flagship
+python -m lab.expansion
+python -m lab.frontiers
+python -m lab.research_v2
 ```
 
 Explore six foundational reference mechanisms, plus the flagship experiments: budget accounting, observed-remove state convergence, adaptive compression, ideal repetition-code error probabilities, exact spatial indexing and causal online forecasting. See [lab notes](lab/README.md) and the [experiment protocol](research/METHOD.md).

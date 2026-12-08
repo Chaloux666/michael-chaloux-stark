@@ -21,6 +21,14 @@ class ORSet:
     adds: frozenset = frozenset()
     removed: frozenset = frozenset()
 
+    def __post_init__(self):
+        if type(self.adds) is not frozenset or type(self.removed) is not frozenset:
+            raise ValueError("immutable sets required")
+        if any(type(pair) is not tuple or len(pair)!=2 or not all(type(v) is str for v in pair) or not pair[1] for pair in self.adds):
+            raise ValueError("invalid add record")
+        tags={t for _,t in self.adds}
+        if len(tags)!=len(self.adds) or not self.removed<=tags:
+            raise ValueError("conflicting tag or unobserved removal")
     def add(self, item, tag):
         if not isinstance(item, str) or not isinstance(tag, str) or not tag:
             raise ValueError("string item and unique tag required")
