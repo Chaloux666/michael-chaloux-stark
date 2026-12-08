@@ -19,6 +19,16 @@ class HTML(HTMLParser):
         if tag=="script":self.inside=False
     def handle_data(self,data):
         if self.inside:self.scripts.append(data)
+def strict_json(data):
+    def pairs(items):
+        result={}
+        for key,value in items:
+            if key in result:raise ValueError("duplicate JSON key: "+key)
+            result[key]=value
+        return result
+    def invalid_constant(value):
+        raise ValueError("nonfinite JSON constant: "+value)
+    return json.loads(data,object_pairs_hook=pairs,parse_constant=invalid_constant)
 def audit():
     names=subprocess.check_output(["git","ls-files","-z"],cwd=ROOT).decode().rstrip("\0").split("\0")
     paths=set(names);issues=[];counts=Counter();links=0;scripts=0
@@ -26,6 +36,8 @@ def audit():
     def check_link(name,target):
         nonlocal links
         url=urlsplit(target)
+        if url.scheme.lower() in {"javascript","vbscript","file"}:
+            issues.append([name,"unsafe link scheme",target]);return
         if url.scheme or url.netloc or not url.path:return
         links+=1
         try:p=(ROOT/name).parent.joinpath(unquote(url.path)).resolve().relative_to(ROOT).as_posix()
@@ -38,7 +50,7 @@ def audit():
         inventory.append({"path":name,"bytes":len(data),"sha256":sha256(data).hexdigest()})
         try:
             if suffix==".py":ast.parse(data,filename=name)
-            elif suffix==".json":json.loads(data)
+            elif suffix==".json":strict_json(data)
             elif suffix==".svg":ElementTree.fromstring(data)
             elif suffix==".md":
                 for target in re.findall(r"\]\(([^)\n]+)\)",data.decode()):check_link(name,target)
