@@ -25,7 +25,7 @@ jobs:
       - run: python3 -O -m unittest discover -s tests -p test_audit_fixes.py -v
       - name: Audit tracked tree and retain evidence
         run: python3 -m lab.repo_audit > repository-evidence.json
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         if: always()
         with:
           name: repository-evidence
