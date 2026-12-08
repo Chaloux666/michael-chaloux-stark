@@ -8,6 +8,10 @@ Original-source test replay, in private working copies:
 - MORPH v0.2: 7 selected original unittest methods, including exhaustive byte influence masks, exact sparse updates, self-XOR cancellation, random graphs, carry, tampered certificate and budget rejection — PASS.
 - Ω-MILLENNIUM v0.4: 6 original unittest methods, including 500 small random SAT comparisons, bounded components, mutations, budget, empty clause and padding — PASS.
 
-Other archives were inspected for integrity, not fully executed. RELAY v0.5 and v0.1, CHALOUX MULTI-MOE and Math Toolkit v0.3 could not be materialized through available authorized raw-byte paths. RELAY text extracts are present in the private ROOT corpus. The source status of each entry is in [the registry](projects.json).
+- J-Lang: 11 original compiler/VM and SQLite database tests — PASS; web API not replayed.
+- CSU-META-COMPILER v0.2: all 69 discovered methods in tests/test_core.py — PASS (values, KnowledgeAtom, event store, evidence, bus, policies, gate, rewrite, codec, archaeology and integration).
+- SIGMA MIRROR: 1 selected original test of transitive correction and reopen persistence — PASS; remaining methods not run.
+
+Total: 94 original unittest methods in five archive families, no observed failures in these selections. Other archives were inspected for integrity, not fully executed. RELAY v0.5 and v0.1, CHALOUX MULTI-MOE and Math Toolkit v0.3 could not be materialized through available authorized raw-byte paths. RELAY text extracts are present in the private ROOT corpus. The source status of each entry is in [the registry](projects.json).
 
 No historical manifest is rewritten to manufacture a pass. No proof of scientific priority or external certification follows from SHA-256 or CRC. Full distribution review, license selection, historical test replay, benchmark comparisons and independent review remain future obligations.

@@ -193,11 +193,11 @@
     "id": "Q20",
     "name": "J-Lang",
     "domain": "compiler",
-    "source_status": "archive",
+    "source_status": "replay",
     "source": "jlang_complete_bundle.zip",
     "source_release": "withheld_pending_review",
     "demo": "stack",
-    "scope": "Bounded stack interpreter, not historical J-Lang syntax compatible."
+    "scope": "11 original compiler/VM and database tests passed; public bounded stack reference is not syntax compatible."
   },
   {
     "id": "Q21",
@@ -213,11 +213,11 @@
     "id": "Q22",
     "name": "CSU-META-COMPILER",
     "domain": "compiler",
-    "source_status": "archive",
+    "source_status": "replay",
     "source": "CSU_META_COMPILER_v0.2.0.zip",
     "source_release": "withheld_pending_review",
     "demo": "stack",
-    "scope": "Tiny typed stack model; no general cross-language compiler."
+    "scope": "69 original core test methods passed locally; public stack demo only, not complete compiler."
   },
   {
     "id": "Q23",
@@ -293,11 +293,11 @@
     "id": "Q30",
     "name": "KnowledgeAtom",
     "domain": "memory",
-    "source_status": "text",
-    "source": "ROOT wave 08: ADD-ROS",
+    "source_status": "component",
+    "source": "CSU_META_COMPILER_v0.2.0.zip",
     "source_release": "withheld_pending_review",
     "demo": "lineage",
-    "scope": "Typed record and parent hash; no complete knowledge representation."
+    "scope": "Original KnowledgeAtom tests among 69 compiler-core tests; public lineage model is distinct."
   },
   {
     "id": "Q31",
@@ -373,11 +373,11 @@
     "id": "Q38",
     "name": "Fractal Vocal Core",
     "domain": "audio",
-    "source_status": "text",
-    "source": "ROOT canonical branches: SYS-022",
+    "source_status": "component",
+    "source": "SIGMA_MIRROR_CORE_v0_1_0.zip",
     "source_release": "withheld_pending_review",
     "demo": "audio",
-    "scope": "Synthetic tone and envelope; no voice clone or TTS model."
+    "scope": "Related module identified in original source/test imports; vocal tests not replayed. Public synthetic envelope only."
   },
   {
     "id": "Q39",
@@ -443,11 +443,11 @@
     "id": "Q45",
     "name": "SIGMA MIRROR",
     "domain": "metacognition",
-    "source_status": "archive",
+    "source_status": "replay",
     "source": "SIGMA_MIRROR_CORE_v0_1_0.zip",
     "source_release": "withheld_pending_review",
     "demo": "calibration",
-    "scope": "Observable confidence calibration, not consciousness."
+    "scope": "One original transitive correction/reopen test passed; public calibration example only."
   },
   {
     "id": "Q46",

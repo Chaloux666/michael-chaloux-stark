@@ -36,9 +36,9 @@ All public code below is newly authored, small, standard-library reference code,
 | Q17 | **CHALOUX MULTI-MOE** | listed | `router` | Archive listed but bytes inaccessible; synthetic expert routing reference. |
 | Q18 | **ONE-PASS / SSTR-MoE** | text | `router` | Toy route budget only; historical profile not requalified. |
 | Q19 | **STARK LOOP** | archive | `prefix` | Prefix reuse and invalidation reference; no native replay or weight change. |
-| Q20 | **J-Lang** | archive | `stack` | Bounded stack interpreter, not historical J-Lang syntax compatible. |
+| Q20 | **J-Lang** | replay | `stack` | 11 original compiler/VM and database tests passed; public bounded stack reference is not syntax compatible. |
 | Q21 | **STARK EVOLVE** | archive | `evolve` | Existing public bounded lineage demonstration; original build not replayed. |
-| Q22 | **CSU-META-COMPILER** | archive | `stack` | Tiny typed stack model; no general cross-language compiler. |
+| Q22 | **CSU-META-COMPILER** | replay | `stack` | 69 original core test methods passed locally; public stack demo only, not complete compiler. |
 | Q23 | **Ω-IR** | text | `geometry` | Existing public grid IR; not historical complete Ω-IR. |
 | Q24 | **STARK EXPLORER** | archive | `evolve` | Historical manifest exceptions retained; no full requalification. |
 | Q25 | **FERO-Ω** | archive | `effects` | Local idempotency demonstration; no external atomicity. |
@@ -46,7 +46,7 @@ All public code below is newly authored, small, standard-library reference code,
 | Q27 | **CSUCapacityRegistry** | text | `authority` | Deny-by-default allowlist; no real external privileges. |
 | Q28 | **Ω-EVOLUTION-GATE** | archive | `gate` | Existing monotonicity counterexample; not original statistical gate replay. |
 | Q29 | **RosariumMemoria** | text | `lineage` | Content-addressed local history; no retrieval benchmark. |
-| Q30 | **KnowledgeAtom** | text | `lineage` | Typed record and parent hash; no complete knowledge representation. |
+| Q30 | **KnowledgeAtom** | component | `lineage` | Original KnowledgeAtom tests among 69 compiler-core tests; public lineage model is distinct. |
 | Q31 | **Living Corpus Ω** | archive | `lineage` | Versioned references; private original corpus not distributed. |
 | Q32 | **Fractal Artifact Engine** | text | `lineage` | Canonical content hashing; not authenticity. |
 | Q33 | **SELF-ARCHAEOLOGY** | archive | `lineage` | Local ancestry check; original archive not executed. |
@@ -54,14 +54,14 @@ All public code below is newly authored, small, standard-library reference code,
 | Q35 | **IAAFT Lab** | text | `surrogate` | Permutation surrogate preserves values, not IAAFT spectrum; IAAFT implementation open. |
 | Q36 | **Math Toolkit** | listed | `signals` | Robust median/MAD reference; archive bytes inaccessible. |
 | Q37 | **RG Flow** | text | `flow` | Discrete contraction example; not original continuous RG equations. |
-| Q38 | **Fractal Vocal Core** | text | `audio` | Synthetic tone and envelope; no voice clone or TTS model. |
+| Q38 | **Fractal Vocal Core** | component | `audio` | Related module identified in original source/test imports; vocal tests not replayed. Public synthetic envelope only. |
 | Q39 | **Prosody Latent Tokens** | unresolved | `audio` | Shared synthetic envelope illustration only. |
 | Q40 | **BreathEngine** | unresolved | `audio` | Shared envelope illustration; no physiological claims. |
 | Q41 | **PHOTONIC INTELLIGENCE** | archive | `photon` | Ideal two-path interference; no hardware or original engine replay. |
 | Q42 | **GEMETRIC** | text | `geometry` | Shared typed grid example; not a physical lattice. |
 | Q43 | **Fractal Engine** | text | `fractal` | Bounded Mandelbrot orbit reference, not historical renderer. |
 | Q44 | **Solar System 3D** | text | `orbit` | Normalized circular orbit illustration, not ephemerides or original 3D scene. |
-| Q45 | **SIGMA MIRROR** | archive | `calibration` | Observable confidence calibration, not consciousness. |
+| Q45 | **SIGMA MIRROR** | replay | `calibration` | One original transitive correction/reopen test passed; public calibration example only. |
 | Q46 | **NOETIC** | text | `calibration` | Behavioral toy model, no claim of subjective experience. |
 | Q47 | **CSU-LILY** | text | `consent` | Default-deny synthetic consent; no real personal data. |
 | Q48 | **Contradiction Agent** | text | `contradiction` | Detect contradictory Boolean assertions, not general reasoning. |

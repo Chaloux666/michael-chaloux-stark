@@ -11,3 +11,4 @@
 - Add the flagship reference campaign, six test methods, public counterexample challenge, share kit and interactive browser playground.
 - Credit the Michael Chaloux Stark × ChatGPT collaboration and document the human–AI coevolution protocol, responsibility boundaries and proposed controlled comparison.
 - Stage the 52-entry research expansion, 32 bounded reference demos, source recovery audit, registry tests and searchable HTML atlas.
+- Record 94 successful selected historical tests across five archive families; distinguish source recovery from public reference validation.
