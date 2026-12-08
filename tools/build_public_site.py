@@ -22,13 +22,17 @@ def build():
         body=f'<nav><a href="../index.html">All 80 dossiers / Tous les dossiers</a><a href="../fr.html">Français</a></nav><h1>{name}</h1><p>{e(i)} · {e(r["status"])} · {e(r["domain"])}</p>'
         for key,label in [("question","Research question"),("scope","Scope"),("method","Method"),("experiment","Experiment / proposed test"),("limit","Limitations")]:
             body+=f'<h2>{label}</h2><p>{e(r.get(key,"Not specified"))}</p>'
+        g=G/"graphics"/f"{i}.svg"
+        (OUT/"graphics").mkdir(exist_ok=True)
+        shutil.copyfile(g,OUT/"graphics"/f"{i}.svg")
+        body+=f'<h2>Conceptual diagram / Schéma</h2><img src="../graphics/{i}.svg" alt="Conceptual research diagram for {name}">'
         body+=f'<h2>Reproduction command (when applicable)</h2><pre>{e(r.get("command","Not specified"))}</pre><p><a href="https://github.com/Chaloux666/michael-chaloux-stark/blob/main/research/gallery/projects/{i}.md">Full source dossier (available after integration)</a></p>'
         write(f"projects/{i}.html",page(r["name"],r["scope"],body,prefix="../"))
     search='<label for="search">Search dossiers / Rechercher</label><input id="search" type="search"><p id="count" aria-live="polite">80 / 80</p><div class="grid" id="entries">'+''.join(cards)+'</div><script src="search.js"></script>'
     write("search.js","const q=document.querySelector('#search');q.addEventListener('input',()=>{let n=0;for(const c of document.querySelectorAll('.entry')){const yes=c.textContent.toLowerCase().includes(q.value.toLowerCase());c.hidden=!yes;if(yes)n++;}document.querySelector('#count').textContent=n+' / 80';});")
     write("index.html",page("CSU–Ω | Research Lab","Independent research in geometry, reproducible computation and formal verification.",nav+"<h1>Geometry. Computation. Proof.</h1><p>Michael Chaloux Stark — independent research architect. 80 research dossiers, not 80 independently validated discoveries. Experimental results and limitations are distinguished.</p>"+search))
     write("fr.html",page("CSU–Ω | Laboratoire de recherche","Géométrie, calcul reproductible, vérification formelle et systèmes adaptatifs.",nav+"<h1>Géométrie. Calcul. Preuves.</h1><p>Michael Chaloux Stark — architecte de recherche indépendant. Les 80 dossiers rassemblent des prototypes, composants, archives et pistes exploratoires. La galerie détaillée est en anglais ; les synthèses et la navigation sont bilingues.</p><h2>Axes scientifiques</h2><p>Géométrie discrète et fractale ; calcul adaptatif sous contraintes ; vérification formelle et reproductibilité ; provenance des résultats.</p>"+search,lang="fr"))
-    shutil.copyfile(ROOT/"publication/demos.html",OUT/"demos.html")
+    shutil.copyfile(ROOT/"publication/demos.html.in",OUT/"demos.html")
     data=json.loads((ROOT/"publication/visibility.json").read_text())
     body=nav+"<h1>Visibility / Visibilité</h1><p>Snapshot / instantané: "+e(data["date"])+"</p><table><thead><tr><th>Repository</th><th>Stars</th><th>Forks</th><th>Releases</th></tr></thead><tbody>"
     for r in data["repositories"]:body+=f'<tr><td>{e(r["name"])}</td><td>{r["stars"]}</td><td>{r["forks"]}</td><td>{r["releases"]}</td></tr>'

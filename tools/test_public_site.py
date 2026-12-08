@@ -34,6 +34,7 @@ with http.server.ThreadingHTTPServer(("127.0.0.1",0),functools.partial(Quiet,dir
         for f in sorted((site/"projects").glob("*.html")):
             assert p.goto(base+"/projects/"+f.name).status==200
             assert p.locator("h1").count()==1
+            assert p.locator('img').evaluate('(img) => img.complete && img.naturalWidth > 0')
         assert len(list((site/"projects").glob("*.html")))==80
         browser.close()
     server.shutdown()
