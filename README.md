@@ -48,6 +48,8 @@ The current campaign expands signed affine error propagation, modular polynomial
 
 ## Research gallery — 80 individual dossiers
 
+[Publication readiness — all 80 dossiers](publication/READINESS.md) · [Three new bounded reference experiments](lab/publication_references.py). These are reference candidates, not releases of historical private implementations.
+
 [Explore every project page and graphic](research/gallery/README.md) · [Interactive gallery (HTML)](docs/gallery.html) · [Eight new research tracks](research/gallery/FRONTIERS.md)
 
 Each dossier includes a research question, mechanism, visual pipeline, evidence status, falsification experiment and limitations. Twenty flagship entries, 52 expansion entries and eight additional historical research tracks overlap; they are not 80 independent inventions.
