@@ -24,8 +24,13 @@ def main():
                     title = page.title()
                     if query:
                         field = page.locator("#" + query)
+                        original_count = page.locator("#count").inner_text()
                         field.fill("zzzz-no-match-qualify-20261208")
+                        if not page.locator("#count").inner_text().startswith("0 /"):
+                            raise RuntimeError(f"{name}: impossible search did not yield zero results")
                         field.fill("")
+                        if page.locator("#count").inner_text() != original_count:
+                            raise RuntimeError(f"{name}: clearing search did not restore results")
                     page.keyboard.press("Tab")
                     state = page.evaluate("""() => ({width: document.documentElement.scrollWidth,
                        viewport: innerWidth, focus: document.activeElement.tagName,
