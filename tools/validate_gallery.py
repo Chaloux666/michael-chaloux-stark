@@ -15,7 +15,7 @@ actual=sorted(p.stem for p in PROJECTS.glob("*.md"))
 unexpected=sorted(set(actual)-set(expected))
 if unexpected: errors.append("unexpected dossier IDs: "+",".join(unexpected))
 
-link_re=re.compile(r"!?[[^]]*](([^)]+))")
+link_re=re.compile(r"!?\\[[^\\]]*\\]\\(([^)]+)\\)")
 checked=0
 for p in [GALLERY/"README.md",*sorted(PROJECTS.glob("*.md"))]:
     text=p.read_text(encoding="utf-8")
@@ -30,7 +30,7 @@ for p in [GALLERY/"README.md",*sorted(PROJECTS.glob("*.md"))]:
             errors.append(f"path escapes repository: {p.relative_to(ROOT)} -> {target}");continue
         if not q.exists(): errors.append(f"broken local link: {p.relative_to(ROOT)} -> {target}")
 
-for rel in ["research/gallery/charts.json","research/gallery/frontier-results.json"]:
+if checked < 300: errors.append(f"too few local links checked: {checked}")\n\nfor rel in ["research/gallery/charts.json","research/gallery/frontier-results.json"]:
     try:json.loads((ROOT/rel).read_text(encoding="utf-8"))
     except Exception as e:errors.append(f"invalid JSON {rel}: {e}")
 
