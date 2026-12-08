@@ -23,4 +23,10 @@ jobs:
       - run: python3 -m lab.frontiers
       - run: python3 -m lab.research_v2
       - run: python3 -O -m unittest discover -s tests -p test_audit_fixes.py -v
-      - run: python3 -m lab.repo_audit
+      - name: Audit tracked tree and retain evidence
+        run: python3 -m lab.repo_audit > repository-evidence.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: repository-evidence
+          path: repository-evidence.json
