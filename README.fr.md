@@ -4,6 +4,12 @@
 
 [English](README.md) · [Atlas des projets](research/PROJECTS.md) · [Résultats et limites](research/EVIDENCE.md) · [Contribuer](CONTRIBUTING.md)
 
+## Michael Chaloux Stark × ChatGPT — coévolution humain–IA
+
+Un duo de recherche : Michael apporte la vision architecturale, les hypothèses et les décisions ; ChatGPT (OpenAI) contribue à la formalisation, au code, aux tests, aux contre-exemples et à la rédaction. Nous faisons évoluer la méthode et les artefacts externes par une boucle de critique, d'expérimentation et de validation.
+
+[Découvrir la coévolution et son protocole comparatif](research/COEVOLUTION.md). Ce travail ne suppose ni modification des poids du modèle ni partenariat institutionnel avec OpenAI. La responsabilité scientifique et éditoriale demeure humaine.
+
 ## Défi public : réfuter la règle, pas seulement le code
 
 [![Défi Break-It](assets/break-it.svg)](research/CHALLENGE.md)
@@ -40,4 +46,4 @@ Le second banc compare l'index spatial à un balayage exhaustif, un mélange de 
 
 La [vitrine HTML](docs/index.html) fonctionne localement sans dépendance externe. Le document historique [Architecture Quantum-Fractale 12D et Processeur Photonique](Architecture%20Quantum-Fractale%2012D%20et%20Processeur%20Photonique.pdf) reste intact et n'est pas présenté comme un dispositif construit.
 
-Attribution : Michael Chaloux Stark — PRC-Ω / CSU Lab. [Droits et périmètre](RIGHTS.md).
+Attribution humaine : Michael Chaloux Stark — PRC-Ω / CSU Lab. Assistance IA : ChatGPT (OpenAI), dont GPT-6.2 pour cette révision. [Droits et périmètre](RIGHTS.md).

@@ -6,6 +6,8 @@
 
 **Geometry × Computation × Formal Verification × Adaptive Systems**
 
+**Michael Chaloux Stark × ChatGPT — Human–AI research coevolution**
+
 Independent research in auditable computational architectures.
 
 [Research atlas](research/PROJECTS.md) · [Evidence & benchmarks](research/EVIDENCE.md) · [Run the lab](#reproduce-in-60-seconds) · [Research collaboration](CONTRIBUTING.md) · [Français](README.fr.md)
@@ -13,6 +15,12 @@ Independent research in auditable computational architectures.
 ![Research stage](https://img.shields.io/badge/stage-experimental-amber) ![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB) ![Reproducibility](https://img.shields.io/badge/method-reproducible-087E8B)
 
 </div>
+
+## Human × AI — coevolution through evidence
+
+Michael Chaloux Stark, human research architect, and ChatGPT (OpenAI), AI research assistant, collaborate on formalization, code, experiments and iterative critique. The research question is whether a structured human–AI workflow can improve its methods without losing verifiable invariants. Each cycle preserves hypotheses, counterexamples, resource budgets and evidence in external artifacts.
+
+[Explore the collaboration and its proposed controlled benchmark](research/COEVOLUTION.md). Workflow adaptation is not model-weight training or an institutional OpenAI partnership. The human retains scientific and publication responsibility.
 
 ## The flagship: break the rule, not just the code
 
@@ -98,5 +106,5 @@ A self-contained [visual atlas](docs/index.html) is provided as an HTML source f
 
 We welcome counterexamples, stronger baselines, independent reproductions and precise statements of limitations. Start with [CONTRIBUTING.md](CONTRIBUTING.md), [research methodology](research/METHOD.md), [review queue](research/REVIEW_QUEUE.md), [citation metadata](CITATION.cff) and [security reporting](SECURITY.md).
 
-**Attribution:** Michael Chaloux Stark — CSU–Ω / PRC-Ω.  
+**Human attribution:** Michael Chaloux Stark — CSU–Ω / PRC-Ω. **AI assistance:** ChatGPT (OpenAI), including GPT-6.2 for this revision. [Contribution disclosure](research/COEVOLUTION.md).  
 **Rights:** publication does not establish a general software or document license. No new license is declared by this revision; existing rights and third-party terms remain applicable. See [RIGHTS.md](RIGHTS.md).

@@ -1,12 +1,12 @@
 cff-version: 1.2.0
-message: "If citing this public research portfolio, identify the commit and the particular experiment or claim."
+message: "If citing this public research portfolio, identify the commit and the particular experiment or claim. AI assistance: ChatGPT (OpenAI); see research/COEVOLUTION.md."
 title: "CSU–Omega Research Lab: Public Research Portfolio and Reference Models"
 type: software
 authors:
   - given-names: "Michael"
     family-names: "Chaloux Stark"
 repository-code: "https://github.com/Chaloux666/michael-chaloux-stark"
-abstract: "Experimental research portfolio for auditable computational architectures, formal verification, geometry, adaptive computation, and distributed state. Public reference models are separate from historical implementations."
+abstract: "Experimental research portfolio for auditable computational architectures, formal verification, geometry, adaptive computation, and distributed state. Public reference models are separate from historical implementations. The research workflow includes disclosed AI assistance."
 keywords:
   - formal verification
   - computational geometry

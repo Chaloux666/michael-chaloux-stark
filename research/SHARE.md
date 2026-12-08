@@ -29,3 +29,11 @@ https://github.com/Chaloux666/michael-chaloux-stark
 [Research banner](../assets/csu-omega-banner.svg) · [Break-It Challenge visual](../assets/break-it.svg).
 
 Do not claim a Riemann proof, quantum hardware result, independent certification, global adoption, or universal superiority. Historical gains are not independent public benchmark results. Use the [evidence ledger](EVIDENCE.md) for qualified statements.
+
+## Human–AI collaboration / collaboration humain–IA
+
+Michael Chaloux Stark × ChatGPT: what happens when a human research architect and an AI assistant iteratively challenge their own methods, code and evidence? CSU–Ω explores this question through public reference experiments and a proposed controlled workflow benchmark. Join the Break-It Challenge: reproduce, falsify, improve.
+
+Michael Chaloux Stark × ChatGPT : que se passe-t-il lorsqu'un architecte humain et une IA mettent continuellement à l'épreuve leurs méthodes, leur code et leurs preuves ? CSU–Ω explore cette coévolution méthodologique. Reproduisez, réfutez, améliorez.
+
+[Collaboration and limits](COEVOLUTION.md) · https://github.com/Chaloux666/michael-chaloux-stark

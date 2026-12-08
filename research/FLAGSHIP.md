@@ -2,6 +2,8 @@
 
 [Research lab](../README.md) · [Interactive playground](../docs/playground.html) · [Challenge](CHALLENGE.md)
 
+[Human–AI coevolution](COEVOLUTION.md) is the working method behind this research portfolio.
+
 **The question:** Can computational systems evolve and compose while preserving explicit, independently checkable invariants?
 
 | Research direction | Public experiment | What is not established |

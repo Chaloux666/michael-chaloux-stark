@@ -9,3 +9,4 @@
 - No new general license, private source release, production certification or independent scientific validation is claimed.
 - Add deterministic spatial, forecasting and codec comparisons, five more test methods and a public research review queue.
 - Add the flagship reference campaign, six test methods, public counterexample challenge, share kit and interactive browser playground.
+- Credit the Michael Chaloux Stark × ChatGPT collaboration and document the human–AI coevolution protocol, responsibility boundaries and proposed controlled comparison.
