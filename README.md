@@ -44,7 +44,7 @@ This repository is the public research entrance. Historical implementations and 
 
 [Three research notes and new experiments](research/studies/README.md) · [ROOT obligations register](research/maintenance/README.md) · [Machine-readable backlog](research/maintenance/obligations.json)
 
-The current campaign expands signed affine error propagation, modular polynomial certification and IAAFT surrogate fidelity. Every tracked file is included in the automated structural audit. Open obligations remain visible; no claim of complete historical qualification.
+The current campaign expands signed affine error propagation, modular polynomial certification and IAAFT surrogate fidelity. [Results and four scientific graphs](research/studies/README.md): 4096 exact corner checks, 192 incremental comparisons, 364 active grid points, 32 surrogate series. [Audit snapshot](research/maintenance/audit-snapshot.json). Every tracked file is included in the automated structural audit. Open obligations remain visible; no claim of complete historical qualification.
 
 ## Research gallery — 80 individual dossiers
 

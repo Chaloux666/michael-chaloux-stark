@@ -16,3 +16,7 @@ python -m unittest discover -s tests -v
 ```
 
 The protocol fixes seeds, workloads and scope in source before the candidate CI. Results are descriptive, not claims of statistical significance, priority, or independent certification.
+
+## Recorded results
+
+[Raw per-seed results](results.json) · [CI run](https://github.com/Chaloux666/michael-chaloux-stark/actions/runs/48120816770). The four new quantitative SVGs are embedded in the articles. This is a frozen result record for the preceding candidate, not a dynamically updated benchmark.

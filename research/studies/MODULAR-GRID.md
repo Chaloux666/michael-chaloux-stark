@@ -21,3 +21,9 @@ Enumerate the degree-12 simplex, select active points, check all triangular zero
 No extension to arbitrary real functions, transcendental operations, randomized approximate testing, or unrestricted degrees is claimed. Historical native Functional Capital timing is not replayed here.
 
 Reproduce: `python -m lab.research_v2`. [Functional Capital dossier](../gallery/projects/N03.md).
+
+## Observed checks
+
+![Active grid comparison](grid.svg)
+
+Full simplex 455, active grid 364, reduction 20.00%. Checked 66066 zero entries above the diagonal, 364 unit diagonal entries, and 364 scaling witnesses. The smaller domain check performed 128 evaluations. [Raw results](results.json) · [CI](https://github.com/Chaloux666/michael-chaloux-stark/actions/runs/48120816770).

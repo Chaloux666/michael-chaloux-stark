@@ -1,0 +1,914 @@
+{
+  "commit": "4ab9e2435723142300bd430cb7ceab6fdf170180",
+  "run": 48120816770,
+  "dag": {
+    "absolute_total": 2879,
+    "corner_checks": 4096,
+    "densities": [
+      1,
+      3,
+      6
+    ],
+    "full_per_density": 1536,
+    "graphs": 64,
+    "limits": "exact linear DAG; counts exclude scanning, cache, full verification and CPU; no measured speedup",
+    "recomputed_by_density": [
+      852,
+      1378,
+      1524
+    ],
+    "rows": [
+      {
+        "absolute": 68,
+        "recomputed": [
+          20,
+          22,
+          24
+        ],
+        "seed": 8100,
+        "signed": 60
+      },
+      {
+        "absolute": 22,
+        "recomputed": [
+          8,
+          24,
+          24
+        ],
+        "seed": 8101,
+        "signed": 22
+      },
+      {
+        "absolute": 39,
+        "recomputed": [
+          20,
+          24,
+          24
+        ],
+        "seed": 8102,
+        "signed": 27
+      },
+      {
+        "absolute": 56,
+        "recomputed": [
+          5,
+          15,
+          24
+        ],
+        "seed": 8103,
+        "signed": 44
+      },
+      {
+        "absolute": 14,
+        "recomputed": [
+          22,
+          19,
+          24
+        ],
+        "seed": 8104,
+        "signed": 14
+      },
+      {
+        "absolute": 11,
+        "recomputed": [
+          18,
+          21,
+          24
+        ],
+        "seed": 8105,
+        "signed": 5
+      },
+      {
+        "absolute": 32,
+        "recomputed": [
+          23,
+          24,
+          24
+        ],
+        "seed": 8106,
+        "signed": 32
+      },
+      {
+        "absolute": 26,
+        "recomputed": [
+          17,
+          23,
+          24
+        ],
+        "seed": 8107,
+        "signed": 26
+      },
+      {
+        "absolute": 80,
+        "recomputed": [
+          0,
+          20,
+          24
+        ],
+        "seed": 8108,
+        "signed": 48
+      },
+      {
+        "absolute": 98,
+        "recomputed": [
+          1,
+          20,
+          24
+        ],
+        "seed": 8109,
+        "signed": 98
+      },
+      {
+        "absolute": 23,
+        "recomputed": [
+          15,
+          23,
+          24
+        ],
+        "seed": 8110,
+        "signed": 13
+      },
+      {
+        "absolute": 48,
+        "recomputed": [
+          10,
+          21,
+          24
+        ],
+        "seed": 8111,
+        "signed": 48
+      },
+      {
+        "absolute": 19,
+        "recomputed": [
+          8,
+          23,
+          24
+        ],
+        "seed": 8112,
+        "signed": 19
+      },
+      {
+        "absolute": 3,
+        "recomputed": [
+          14,
+          21,
+          24
+        ],
+        "seed": 8113,
+        "signed": 3
+      },
+      {
+        "absolute": 54,
+        "recomputed": [
+          14,
+          22,
+          24
+        ],
+        "seed": 8114,
+        "signed": 46
+      },
+      {
+        "absolute": 8,
+        "recomputed": [
+          18,
+          24,
+          23
+        ],
+        "seed": 8115,
+        "signed": 8
+      },
+      {
+        "absolute": 28,
+        "recomputed": [
+          9,
+          24,
+          24
+        ],
+        "seed": 8116,
+        "signed": 20
+      },
+      {
+        "absolute": 69,
+        "recomputed": [
+          13,
+          22,
+          24
+        ],
+        "seed": 8117,
+        "signed": 53
+      },
+      {
+        "absolute": 105,
+        "recomputed": [
+          5,
+          21,
+          24
+        ],
+        "seed": 8118,
+        "signed": 89
+      },
+      {
+        "absolute": 112,
+        "recomputed": [
+          21,
+          24,
+          24
+        ],
+        "seed": 8119,
+        "signed": 16
+      },
+      {
+        "absolute": 23,
+        "recomputed": [
+          5,
+          20,
+          24
+        ],
+        "seed": 8120,
+        "signed": 13
+      },
+      {
+        "absolute": 16,
+        "recomputed": [
+          11,
+          20,
+          24
+        ],
+        "seed": 8121,
+        "signed": 12
+      },
+      {
+        "absolute": 88,
+        "recomputed": [
+          8,
+          23,
+          23
+        ],
+        "seed": 8122,
+        "signed": 56
+      },
+      {
+        "absolute": 9,
+        "recomputed": [
+          3,
+          22,
+          24
+        ],
+        "seed": 8123,
+        "signed": 9
+      },
+      {
+        "absolute": 6,
+        "recomputed": [
+          3,
+          22,
+          23
+        ],
+        "seed": 8124,
+        "signed": 6
+      },
+      {
+        "absolute": 8,
+        "recomputed": [
+          16,
+          22,
+          24
+        ],
+        "seed": 8125,
+        "signed": 4
+      },
+      {
+        "absolute": 433,
+        "recomputed": [
+          22,
+          24,
+          24
+        ],
+        "seed": 8126,
+        "signed": 183
+      },
+      {
+        "absolute": 38,
+        "recomputed": [
+          16,
+          22,
+          24
+        ],
+        "seed": 8127,
+        "signed": 34
+      },
+      {
+        "absolute": 55,
+        "recomputed": [
+          3,
+          24,
+          24
+        ],
+        "seed": 8128,
+        "signed": 49
+      },
+      {
+        "absolute": 68,
+        "recomputed": [
+          1,
+          24,
+          24
+        ],
+        "seed": 8129,
+        "signed": 16
+      },
+      {
+        "absolute": 8,
+        "recomputed": [
+          17,
+          23,
+          22
+        ],
+        "seed": 8130,
+        "signed": 8
+      },
+      {
+        "absolute": 12,
+        "recomputed": [
+          18,
+          24,
+          23
+        ],
+        "seed": 8131,
+        "signed": 12
+      },
+      {
+        "absolute": 56,
+        "recomputed": [
+          22,
+          24,
+          24
+        ],
+        "seed": 8132,
+        "signed": 18
+      },
+      {
+        "absolute": 23,
+        "recomputed": [
+          2,
+          24,
+          24
+        ],
+        "seed": 8133,
+        "signed": 15
+      },
+      {
+        "absolute": 23,
+        "recomputed": [
+          16,
+          11,
+          24
+        ],
+        "seed": 8134,
+        "signed": 21
+      },
+      {
+        "absolute": 84,
+        "recomputed": [
+          14,
+          19,
+          24
+        ],
+        "seed": 8135,
+        "signed": 44
+      },
+      {
+        "absolute": 21,
+        "recomputed": [
+          20,
+          23,
+          23
+        ],
+        "seed": 8136,
+        "signed": 9
+      },
+      {
+        "absolute": 27,
+        "recomputed": [
+          22,
+          19,
+          24
+        ],
+        "seed": 8137,
+        "signed": 25
+      },
+      {
+        "absolute": 30,
+        "recomputed": [
+          17,
+          22,
+          24
+        ],
+        "seed": 8138,
+        "signed": 10
+      },
+      {
+        "absolute": 19,
+        "recomputed": [
+          17,
+          24,
+          24
+        ],
+        "seed": 8139,
+        "signed": 7
+      },
+      {
+        "absolute": 18,
+        "recomputed": [
+          11,
+          11,
+          23
+        ],
+        "seed": 8140,
+        "signed": 18
+      },
+      {
+        "absolute": 2,
+        "recomputed": [
+          9,
+          24,
+          23
+        ],
+        "seed": 8141,
+        "signed": 2
+      },
+      {
+        "absolute": 48,
+        "recomputed": [
+          23,
+          24,
+          24
+        ],
+        "seed": 8142,
+        "signed": 36
+      },
+      {
+        "absolute": 35,
+        "recomputed": [
+          10,
+          15,
+          24
+        ],
+        "seed": 8143,
+        "signed": 15
+      },
+      {
+        "absolute": 7,
+        "recomputed": [
+          17,
+          24,
+          24
+        ],
+        "seed": 8144,
+        "signed": 7
+      },
+      {
+        "absolute": 10,
+        "recomputed": [
+          11,
+          17,
+          22
+        ],
+        "seed": 8145,
+        "signed": 6
+      },
+      {
+        "absolute": 46,
+        "recomputed": [
+          6,
+          23,
+          24
+        ],
+        "seed": 8146,
+        "signed": 42
+      },
+      {
+        "absolute": 8,
+        "recomputed": [
+          19,
+          23,
+          24
+        ],
+        "seed": 8147,
+        "signed": 8
+      },
+      {
+        "absolute": 2,
+        "recomputed": [
+          21,
+          24,
+          24
+        ],
+        "seed": 8148,
+        "signed": 2
+      },
+      {
+        "absolute": 9,
+        "recomputed": [
+          13,
+          22,
+          24
+        ],
+        "seed": 8149,
+        "signed": 9
+      },
+      {
+        "absolute": 19,
+        "recomputed": [
+          18,
+          24,
+          24
+        ],
+        "seed": 8150,
+        "signed": 17
+      },
+      {
+        "absolute": 40,
+        "recomputed": [
+          17,
+          15,
+          24
+        ],
+        "seed": 8151,
+        "signed": 28
+      },
+      {
+        "absolute": 76,
+        "recomputed": [
+          15,
+          24,
+          24
+        ],
+        "seed": 8152,
+        "signed": 12
+      },
+      {
+        "absolute": 220,
+        "recomputed": [
+          10,
+          23,
+          23
+        ],
+        "seed": 8153,
+        "signed": 188
+      },
+      {
+        "absolute": 10,
+        "recomputed": [
+          12,
+          20,
+          24
+        ],
+        "seed": 8154,
+        "signed": 10
+      },
+      {
+        "absolute": 52,
+        "recomputed": [
+          8,
+          20,
+          24
+        ],
+        "seed": 8155,
+        "signed": 8
+      },
+      {
+        "absolute": 24,
+        "recomputed": [
+          17,
+          22,
+          24
+        ],
+        "seed": 8156,
+        "signed": 24
+      },
+      {
+        "absolute": 96,
+        "recomputed": [
+          11,
+          20,
+          24
+        ],
+        "seed": 8157,
+        "signed": 52
+      },
+      {
+        "absolute": 14,
+        "recomputed": [
+          11,
+          23,
+          24
+        ],
+        "seed": 8158,
+        "signed": 14
+      },
+      {
+        "absolute": 40,
+        "recomputed": [
+          14,
+          22,
+          24
+        ],
+        "seed": 8159,
+        "signed": 32
+      },
+      {
+        "absolute": 62,
+        "recomputed": [
+          19,
+          22,
+          24
+        ],
+        "seed": 8160,
+        "signed": 6
+      },
+      {
+        "absolute": 23,
+        "recomputed": [
+          19,
+          22,
+          24
+        ],
+        "seed": 8161,
+        "signed": 23
+      },
+      {
+        "absolute": 16,
+        "recomputed": [
+          11,
+          18,
+          24
+        ],
+        "seed": 8162,
+        "signed": 16
+      },
+      {
+        "absolute": 40,
+        "recomputed": [
+          16,
+          23,
+          24
+        ],
+        "seed": 8163,
+        "signed": 16
+      }
+    ],
+    "signed_total": 1833,
+    "strictly_tighter": 40,
+    "updates": 192
+  },
+  "grid": {
+    "active_grid": 364,
+    "diagonal_checks": 364,
+    "dimensions": 3,
+    "full_simplex": 455,
+    "limits": "integer polynomial functions, total degree <=12, exact scalar point-evaluation identification; no general symbolic lower bound",
+    "modulus": 256,
+    "realizable_binary_basis": 364,
+    "small_domain_vanishing_checks": 128,
+    "total_degree": 12,
+    "triangular_off_diagonal_checks": 66066
+  },
+  "iaaft": {
+    "iterations": 20,
+    "length": 32,
+    "limits": "best-so-far includes initial shuffle; not a hypothesis test, exact spectrum, independent surrogate, or equal-cost comparison",
+    "mean_iaaft": 0.074517109,
+    "mean_shuffle": 0.9178397233,
+    "rows": [
+      {
+        "iaaft_error": 0.0543394957,
+        "rank_exact": true,
+        "regime": "periodic",
+        "seed": 8200,
+        "shuffle_error": 1.0868927652
+      },
+      {
+        "iaaft_error": 0.1043399259,
+        "rank_exact": true,
+        "regime": "ar1",
+        "seed": 8200,
+        "shuffle_error": 0.8106306776
+      },
+      {
+        "iaaft_error": 0.0438312148,
+        "rank_exact": true,
+        "regime": "periodic",
+        "seed": 8201,
+        "shuffle_error": 1.1692234381
+      },
+      {
+        "iaaft_error": 0.0983747994,
+        "rank_exact": true,
+        "regime": "ar1",
+        "seed": 8201,
+        "shuffle_error": 0.7344840981
+      },
+      {
+        "iaaft_error": 0.070247612,
+        "rank_exact": true,
+        "regime": "periodic",
+        "seed": 8202,
+        "shuffle_error": 1.1035080788
+      },
+      {
+        "iaaft_error": 0.0835610229,
+        "rank_exact": true,
+        "regime": "ar1",
+        "seed": 8202,
+        "shuffle_error": 0.8412826324
+      },
+      {
+        "iaaft_error": 0.0523126632,
+        "rank_exact": true,
+        "regime": "periodic",
+        "seed": 8203,
+        "shuffle_error": 0.9868162011
+      },
+      {
+        "iaaft_error": 0.0693237345,
+        "rank_exact": true,
+        "regime": "ar1",
+        "seed": 8203,
+        "shuffle_error": 0.9529841628
+      },
+      {
+        "iaaft_error": 0.1321072146,
+        "rank_exact": true,
+        "regime": "periodic",
+        "seed": 8204,
+        "shuffle_error": 1.1805217842
+      },
+      {
+        "iaaft_error": 0.2276445809,
+        "rank_exact": true,
+        "regime": "ar1",
+        "seed": 8204,
+        "shuffle_error": 0.7647821807
+      },
+      {
+        "iaaft_error": 0.0691381243,
+        "rank_exact": true,
+        "regime": "periodic",
+        "seed": 8205,
+        "shuffle_error": 1.0489541165
+      },
+      {
+        "iaaft_error": 0.0901737064,
+        "rank_exact": true,
+        "regime": "ar1",
+        "seed": 8205,
+        "shuffle_error": 0.6699772378
+      },
+      {
+        "iaaft_error": 0.0465019738,
+        "rank_exact": true,
+        "regime": "periodic",
+        "seed": 8206,
+        "shuffle_error": 1.0157057285
+      },
+      {
+        "iaaft_error": 0.0625842695,
+        "rank_exact": true,
+        "regime": "ar1",
+        "seed": 8206,
+        "shuffle_error": 0.6171905528
+      },
+      {
+        "iaaft_error": 0.0481482284,
+        "rank_exact": true,
+        "regime": "periodic",
+        "seed": 8207,
+        "shuffle_error": 0.9733145522
+      },
+      {
+        "iaaft_error": 0.0497656248,
+        "rank_exact": true,
+        "regime": "ar1",
+        "seed": 8207,
+        "shuffle_error": 0.7058754731
+      },
+      {
+        "iaaft_error": 0.0568129638,
+        "rank_exact": true,
+        "regime": "periodic",
+        "seed": 8208,
+        "shuffle_error": 1.1145757727
+      },
+      {
+        "iaaft_error": 0.0863226086,
+        "rank_exact": true,
+        "regime": "ar1",
+        "seed": 8208,
+        "shuffle_error": 0.7512238831
+      },
+      {
+        "iaaft_error": 0.0488760455,
+        "rank_exact": true,
+        "regime": "periodic",
+        "seed": 8209,
+        "shuffle_error": 1.1407647203
+      },
+      {
+        "iaaft_error": 0.1165642222,
+        "rank_exact": true,
+        "regime": "ar1",
+        "seed": 8209,
+        "shuffle_error": 1.1609424387
+      },
+      {
+        "iaaft_error": 0.0636744396,
+        "rank_exact": true,
+        "regime": "periodic",
+        "seed": 8210,
+        "shuffle_error": 1.0884408387
+      },
+      {
+        "iaaft_error": 0.0377365728,
+        "rank_exact": true,
+        "regime": "ar1",
+        "seed": 8210,
+        "shuffle_error": 0.3089202549
+      },
+      {
+        "iaaft_error": 0.1090602452,
+        "rank_exact": true,
+        "regime": "periodic",
+        "seed": 8211,
+        "shuffle_error": 1.1635452496
+      },
+      {
+        "iaaft_error": 0.0431762653,
+        "rank_exact": true,
+        "regime": "ar1",
+        "seed": 8211,
+        "shuffle_error": 0.508410609
+      },
+      {
+        "iaaft_error": 0.0355981153,
+        "rank_exact": true,
+        "regime": "periodic",
+        "seed": 8212,
+        "shuffle_error": 1.098935017
+      },
+      {
+        "iaaft_error": 0.1110978207,
+        "rank_exact": true,
+        "regime": "ar1",
+        "seed": 8212,
+        "shuffle_error": 0.7160520506
+      },
+      {
+        "iaaft_error": 0.1018703936,
+        "rank_exact": true,
+        "regime": "periodic",
+        "seed": 8213,
+        "shuffle_error": 1.2016597966
+      },
+      {
+        "iaaft_error": 0.05980823,
+        "rank_exact": true,
+        "regime": "ar1",
+        "seed": 8213,
+        "shuffle_error": 0.6433179531
+      },
+      {
+        "iaaft_error": 0.0193543734,
+        "rank_exact": true,
+        "regime": "periodic",
+        "seed": 8214,
+        "shuffle_error": 1.1584782989
+      },
+      {
+        "iaaft_error": 0.055702111,
+        "rank_exact": true,
+        "regime": "ar1",
+        "seed": 8214,
+        "shuffle_error": 0.6803673892
+      },
+      {
+        "iaaft_error": 0.0826540832,
+        "rank_exact": true,
+        "regime": "periodic",
+        "seed": 8215,
+        "shuffle_error": 1.1034800541
+      },
+      {
+        "iaaft_error": 0.0538448057,
+        "rank_exact": true,
+        "regime": "ar1",
+        "seed": 8215,
+        "shuffle_error": 0.8696131405
+      }
+    ],
+    "series": 32,
+    "strict_improvement": 32
+  },
+  "schema": "csu-research-v2"
+}

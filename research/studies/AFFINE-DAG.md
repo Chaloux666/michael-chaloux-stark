@@ -17,3 +17,26 @@ Incremental evaluation keeps a trusted previous state. An input difference marks
 The proof is for linear DAGs on bounded independent inputs. Nonlinear operations require justified enclosures, and floating point requires roundoff accounting. The generated graphs are a synthetic family, not a representative workload survey. A next step is a native sparse scheduler with measured end-to-end latency at different mutation densities and exact output checks.
 
 Reproduce: `python -m lab.research_v2`. [Gallery: BITRACE](../gallery/projects/Q01.md) · [MORPH](../gallery/projects/Q07.md) · [Signed causal fabric](../gallery/projects/N01.md).
+
+## Observed results — 2026-12-08
+
+![Signed bounds](affine.svg)
+
+| Measure | Observed |
+|---|---:|
+| Graphs | 64 |
+| Exact corner checks | 4096 |
+| Exact incremental comparisons | 192 |
+| Strictly tighter signed bound | 40/64 |
+| Sum of absolute path bounds | 2879 |
+| Sum of signed bounds | 1833 |
+
+![Incremental counts](incremental.svg)
+
+| Changed inputs | Full internal nodes | Incremental nodes | Count reduction |
+|---:|---:|---:|---:|
+| 1/6 | 1536 | 852 | 44.53% |
+| 3/6 | 1536 | 1378 | 10.29% |
+| 6/6 | 1536 | 1524 | 0.78% |
+
+The benefit shrinks at dense changes; no elapsed-time result is implied. [Raw results](results.json) · [CI](https://github.com/Chaloux666/michael-chaloux-stark/actions/runs/48120816770).

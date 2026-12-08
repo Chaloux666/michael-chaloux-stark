@@ -19,3 +19,9 @@ The output is not necessarily an independent sample from a specified null distri
 Reproduce: `python -m lab.research_v2`. [Historical IAAFT entry](../gallery/projects/Q35.md).
 
 Methodological reference: Schreiber and Schmitz, *Improved surrogate data for nonlinearity tests*, Physical Review Letters 77 (1996), 635–638, DOI 10.1103/PhysRevLett.77.635. This is a standard surrogate technique, not a claim of original invention.
+
+## Observed results
+
+![Spectral error comparison](iaaft.svg)
+
+All 32 series preserved the exact sample multiset. 32/32 strictly improved relative to the initial shuffle. Mean spectral error 0.9178397233 → 0.074517109 (91.88% reduction). Because best-so-far includes the baseline, non-regression is by construction; strict improvement is the observed empirical result. No test of statistical significance or equal CPU was performed. [Raw results](results.json) · [CI](https://github.com/Chaloux666/michael-chaloux-stark/actions/runs/48120816770).

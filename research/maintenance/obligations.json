@@ -1,31 +1,35 @@
 [
   {
     "id": "P0-01",
-    "status": "CLOSED_CANDIDATE",
+    "status": "CLOSED_LOCAL",
     "subject": "Whole-tree audit",
     "action": "Run path/hash, format, local links and inline JS checks for every tracked file in CI",
-    "acceptance": "Zero audit issues; full inventory emitted"
+    "acceptance": "Zero audit issues; full inventory emitted",
+    "evidence": "GitHub Actions 48120816770; scoped reference or structural control only"
   },
   {
     "id": "P0-02",
-    "status": "CLOSED_CANDIDATE",
+    "status": "CLOSED_LOCAL",
     "subject": "OR-set invalid state",
     "action": "Validate direct construction, unique tags and observed tombstones",
-    "acceptance": "Malformed state rejected; existing ACI tests pass"
+    "acceptance": "Malformed state rejected; existing ACI tests pass",
+    "evidence": "GitHub Actions 48120816770; scoped reference or structural control only"
   },
   {
     "id": "P0-03",
-    "status": "CLOSED_CANDIDATE",
+    "status": "CLOSED_LOCAL",
     "subject": "Optimization-mode checks",
     "action": "Replace removable assert contracts in frontiers and test Python -O",
-    "acceptance": "Same checks execute under -O"
+    "acceptance": "Same checks execute under -O",
+    "evidence": "GitHub Actions 48120816770; scoped reference or structural control only"
   },
   {
     "id": "P0-04",
-    "status": "CLOSED_CANDIDATE",
+    "status": "CLOSED_LOCAL",
     "subject": "Lineage record types",
     "action": "Reject Boolean losses and malformed rows",
-    "acceptance": "Negative controls plus deterministic replay"
+    "acceptance": "Negative controls plus deterministic replay",
+    "evidence": "GitHub Actions 48120816770; scoped reference or structural control only"
   },
   {
     "id": "P0-05",
@@ -99,24 +103,27 @@
   },
   {
     "id": "P1-01",
-    "status": "CLOSED_CANDIDATE",
+    "status": "CLOSED_LOCAL",
     "subject": "Affine DAG research",
     "action": "Extend fixed examples to 64 graphs, exact signed bounds and incremental updates",
-    "acceptance": "4096 corner checks and 192 equality checks"
+    "acceptance": "4096 corner checks and 192 equality checks",
+    "evidence": "GitHub Actions 48120816770; scoped reference or structural control only"
   },
   {
     "id": "P1-02",
-    "status": "CLOSED_CANDIDATE",
+    "status": "CLOSED_LOCAL",
     "subject": "Modular active grid",
     "action": "Verify finite Newton grid and document proof scope",
-    "acceptance": "364 active points, triangularity and scaling checks"
+    "acceptance": "364 active points, triangularity and scaling checks",
+    "evidence": "GitHub Actions 48120816770; scoped reference or structural control only"
   },
   {
     "id": "P1-03",
-    "status": "CLOSED_CANDIDATE",
+    "status": "CLOSED_LOCAL",
     "subject": "IAAFT implementation",
     "action": "Implement spectral/rank alternating projections",
-    "acceptance": "32 series, distribution exact, spectral error report"
+    "acceptance": "32 series, distribution exact, spectral error report",
+    "evidence": "GitHub Actions 48120816770; scoped reference or structural control only"
   },
   {
     "id": "P1-04",
