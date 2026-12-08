@@ -23,7 +23,7 @@ class TestGallery(unittest.TestCase):
     def test_numeric_charts_and_frozen_results(self):
         from lab.frontiers import campaign
         frozen=json.loads((G/"frontier-results.json").read_text())
-        self.assertEqual(frozen["results"],campaign())
+        self.assertEqual(frozen["results"],json.loads(json.dumps(campaign(),sort_keys=True,allow_nan=False)))
         charts=json.loads((G/"charts.json").read_text())
         self.assertEqual(len(charts),24)
         html=(ROOT/"docs/gallery.html").read_text()
