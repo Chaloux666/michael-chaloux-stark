@@ -40,6 +40,16 @@ CSU–Ω explores how specialized computational components can cooperate under e
 
 This repository is the public research entrance. Historical implementations and private evidence are **not automatically released**. Public reference experiments are small, inspectable and clearly separated from the original research branches.
 
+## Expanded research atlas — 52 curated entries
+
+[Qualification registry](research/expansion/README.md) · [Source recovery audit](research/expansion/SOURCE_AUDIT.md) · [Interactive expansion atlas](docs/expansion.html)
+
+Explore 52 historical projects and subprojects, with source-recovery levels and 32 bounded public reference demonstrations. These entries overlap the existing 20 flagship programs; they are not 72 independent inventions. The original archives are withheld pending further review.
+
+```bash
+python -m lab.expansion
+```
+
 ## Flagship research
 
 | Program | Research question | Public starting point |

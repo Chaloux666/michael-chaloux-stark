@@ -19,3 +19,4 @@ jobs:
       - run: python3 -m json.tool research/projects.json > /dev/null
       - run: python3 -m lab.experiments
       - run: python3 -m lab.flagship
+      - run: python3 -m lab.expansion

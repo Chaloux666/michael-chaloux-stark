@@ -31,6 +31,10 @@ Le laboratoire public présente vingt familles de recherche, sept dossiers thém
 | Adaptation | Ω-CELLULAR, QSAGA |
 | Résilience | Ω-QUANTUM, ROOT GUARD, Trust Continuity, Ω-SENTINEL |
 
+## Expansion : 52 entrées de recherche
+
+[Registre détaillé](research/expansion/README.md) · [Audit des sources](research/expansion/SOURCE_AUDIT.md) · [Atlas interactif](docs/expansion.html). Les 52 entrées comprennent des sous-projets des vingt programmes initiaux. Les 32 démonstrations sont des modèles de référence bornés, pas les moteurs historiques complets. Les archives originales restent privées avant revue.
+
 ## Démarrer
 
 ```bash
@@ -40,6 +44,7 @@ python -m unittest discover -s tests -v
 python lab/reference.py
 python -m lab.experiments
 python -m lab.flagship
+python -m lab.expansion
 ```
 
 Le second banc compare l'index spatial à un balayage exhaustif, un mélange de prévisions à trois politiques fixes, et les tailles de compression avec et sans coût de référence. Les expériences sont volontairement petites et lisibles. Elles distinguent modèles idéalisés, résultats rapportés et preuves effectivement vérifiées. Le programme ne revendique ni preuve de l'hypothèse de Riemann, ni résultat quantique matériel, ni supériorité universelle.

@@ -33,3 +33,7 @@ A curated index of research lines, not a count of validated products. Public ref
 2. Connect each contract to executable code and test its refinement.
 3. Compare with strong public baselines on reserved tasks at matched cost.
 4. Record negative results and publish only reviewed evidence.
+
+## Expanded historical research index
+
+[52 curated research entries](expansion/README.md) with original-source status and shared public demos. These overlap the flagship programs and are not counted as independent validated technologies.

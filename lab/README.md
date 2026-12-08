@@ -19,3 +19,7 @@ The second command produces deterministic JSON using seeds 1901–1903: 120 spat
 ## Flagship reference experiments
 
 Run `python -m lab.flagship`. This deterministic campaign demonstrates a typed grid compiler, a counterexample to a toy non-monotone score, bounded mutation lineage and canonical evidence hashing. Read [the flagship research dossier](../research/FLAGSHIP.md) for assumptions and limitations.
+
+## Expansion campaign
+
+`python -m lab.expansion` runs 32 bounded reference demos mapped to the [52-entry qualification registry](../research/expansion/README.md). Each demonstration states its scope; none substitutes for complete original replay.
