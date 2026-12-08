@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If citing this public research portfolio, identify the commit and the particular experiment or claim."
+title: "CSU–Omega Research Lab: Public Research Portfolio and Reference Models"
+type: software
+authors:
+  - name: "Michael Chaloux Stark"
+repository-code: "https://github.com/Chaloux666/michael-chaloux-stark"
+abstract: "Experimental research portfolio for auditable computational architectures, formal verification, geometry, adaptive computation, and distributed state. Public reference models are separate from historical implementations."
+keywords:
+  - formal verification
+  - computational geometry
+  - reproducibility
+  - adaptive computation
+  - distributed systems

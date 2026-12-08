@@ -1,0 +1,142 @@
+[
+  {
+    "name": "RIEMANN Ω24",
+    "spectrum": "Mathematics",
+    "stage": "Research frontier",
+    "scope": "Finite-window positivity and signed compensation; analytic extension remains open.",
+    "dossier": "FORMAL.md"
+  },
+  {
+    "name": "Ω-PROOF-FABRIC",
+    "spectrum": "Mathematics",
+    "stage": "Historical research",
+    "scope": "Formal algebra, numerical enclosures, proof obligations and counterexamples.",
+    "dossier": "FORMAL.md"
+  },
+  {
+    "name": "Ω-ACI",
+    "spectrum": "Distributed systems",
+    "stage": "Public reference",
+    "scope": "Associative, commutative, idempotent state merge; unique tags and observed removal.",
+    "dossier": "DATA.md"
+  },
+  {
+    "name": "CSU-Core",
+    "spectrum": "Computing",
+    "stage": "Historical prototype",
+    "scope": "Bounded C++ kernels, resource envelopes, interface validation.",
+    "dossier": "COMPUTE.md"
+  },
+  {
+    "name": "Ω-ROUTER",
+    "spectrum": "Computing",
+    "stage": "Historical experiment",
+    "scope": "Select optimizers according to quality, CPU cost and information budget.",
+    "dossier": "COMPUTE.md"
+  },
+  {
+    "name": "CHIMERA",
+    "spectrum": "Computing",
+    "stage": "Research line",
+    "scope": "Multi-engine selection and cost-sensitive evaluation.",
+    "dossier": "COMPUTE.md"
+  },
+  {
+    "name": "CSU–LLM",
+    "spectrum": "Computing",
+    "stage": "Open experiment",
+    "scope": "Compare identical LLMs with and without external orchestration; no weight modification claimed.",
+    "dossier": "COMPUTE.md"
+  },
+  {
+    "name": "Ω-GEOMETRY",
+    "spectrum": "Geometry",
+    "stage": "Historical experiment",
+    "scope": "Exact spatial queries, indexed candidate filtering and recursive structures.",
+    "dossier": "GEOMETRY.md"
+  },
+  {
+    "name": "Ω-RITUAL",
+    "spectrum": "Geometry",
+    "stage": "Research line",
+    "scope": "Translate symbolic geometry into typed graphs and explicit contracts.",
+    "dossier": "GEOMETRY.md"
+  },
+  {
+    "name": "SIGMA / SIGMA-FRACTAL",
+    "spectrum": "Geometry",
+    "stage": "Public prototype",
+    "scope": "Angular random walk; fractal dimension is not established.",
+    "dossier": "GEOMETRY.md"
+  },
+  {
+    "name": "SFS",
+    "spectrum": "Geometry",
+    "stage": "Research line",
+    "scope": "Bounded recursive structures and termination constraints.",
+    "dossier": "GEOMETRY.md"
+  },
+  {
+    "name": "Fractal-Bit",
+    "spectrum": "Data",
+    "stage": "Public reference",
+    "scope": "Select raw, compressed or reference-relative representations.",
+    "dossier": "DATA.md"
+  },
+  {
+    "name": "μ-NEXUS",
+    "spectrum": "Data",
+    "stage": "Historical prototype",
+    "scope": "Bounded block encoding and integrity checks.",
+    "dossier": "DATA.md"
+  },
+  {
+    "name": "Ω-MEMORY",
+    "spectrum": "Data",
+    "stage": "Historical prototype",
+    "scope": "Versioned memory, authenticated storage and retrieval provenance.",
+    "dossier": "DATA.md"
+  },
+  {
+    "name": "CSU-FEDERATION",
+    "spectrum": "Distributed systems",
+    "stage": "Research line",
+    "scope": "Bind contracts to implementations; qualify composition and failure recovery.",
+    "dossier": "DATA.md"
+  },
+  {
+    "name": "Ω-CELLULAR",
+    "spectrum": "Adaptation",
+    "stage": "Historical experiment",
+    "scope": "Bounded evolutionary search with resource and selection constraints.",
+    "dossier": "COMPUTE.md"
+  },
+  {
+    "name": "QSAGA",
+    "spectrum": "Adaptation",
+    "stage": "Historical experiment",
+    "scope": "Online expert weighting and prediction without future-data access.",
+    "dossier": "COMPUTE.md"
+  },
+  {
+    "name": "Ω-QUANTUM",
+    "spectrum": "Resilience",
+    "stage": "Public reference",
+    "scope": "Ideal repetition-code error models; no hardware claim.",
+    "dossier": "RESILIENCE.md"
+  },
+  {
+    "name": "ROOT GUARD / Trust Continuity",
+    "spectrum": "Resilience",
+    "stage": "Research line",
+    "scope": "Authenticity, state freshness, rollback resistance and independent witnesses.",
+    "dossier": "RESILIENCE.md"
+  },
+  {
+    "name": "Ω-SENTINEL",
+    "spectrum": "Resilience",
+    "stage": "Research line",
+    "scope": "Defensive monitoring, supply-chain checks and reproducible remediation.",
+    "dossier": "RESILIENCE.md"
+  }
+]

@@ -1,0 +1,24 @@
+name: Research reproduction or counterexample
+description: Report a reproducible result or a precise failure.
+title: "[Research]: "
+body:
+  - type: textarea
+    id: claim
+    attributes:
+      label: Claim and scope
+      description: Which project, statement and source revision are you testing?
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Reproduction
+      description: Environment, exact command, baseline, budget, seed and raw output.
+    validations:
+      required: true
+  - type: textarea
+    id: interpretation
+    attributes:
+      label: Interpretation and limitations
+    validations:
+      required: true

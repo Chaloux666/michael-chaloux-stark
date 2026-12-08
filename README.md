@@ -1,7 +1,88 @@
-# Michael Chaloux Stark — documentation publique
+<div align="center">
 
-Dépôt documentaire. Il contient le document historique « Architecture Quantum-Fractale 12D et Processeur Photonique.pdf » ([PDF](Architecture%20Quantum-Fractale%2012D%20et%20Processeur%20Photonique.pdf)).
+<img src="assets/csu-omega-banner.svg" alt="CSU Omega Research Lab — geometry, computation, proof" width="100%">
 
-Le nom du document désigne un projet de recherche. La présence du PDF ne démontre pas la fabrication d'un processeur photonique, l'exécution de calcul quantique, ni une architecture validée à douze dimensions. Le PDF est conservé sans modification ; son contenu scientifique n'a pas fait l'objet d'une revue intégrale dans cette mise à jour.
+# Michael Chaloux Stark · CSU–Ω Research Lab
 
-Ce dépôt ne contient aucun moteur exécutable, banc d'essai ou procédure de reproduction. Aucune licence générale n'est déclarée ici. Le contenu initial du README reste dans l'historique Git.
+**Geometry × Computation × Formal Verification × Adaptive Systems**
+
+Independent research in auditable computational architectures.
+
+[Research atlas](research/PROJECTS.md) · [Evidence & benchmarks](research/EVIDENCE.md) · [Run the lab](#reproduce-in-60-seconds) · [Research collaboration](CONTRIBUTING.md) · [Français](README.fr.md)
+
+![Research stage](https://img.shields.io/badge/stage-experimental-amber) ![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB) ![Reproducibility](https://img.shields.io/badge/method-reproducible-087E8B)
+
+</div>
+
+## Research vision
+
+CSU–Ω explores how specialized computational components can cooperate under explicit contracts, measurable resource budgets and falsifiable claims. The aim is not to declare a universally superior algorithm, but to identify where composition, adaptation and verification improve a precisely defined task.
+
+This repository is the public research entrance. Historical implementations and private evidence are **not automatically released**. Public reference experiments are small, inspectable and clearly separated from the original research branches.
+
+## Flagship research
+
+| Program | Research question | Public starting point |
+|---|---|---|
+| **Ω-PROOF-FABRIC / RIEMANN Ω24** | How can numerical evidence, algebraic lemmas and formal proof interact? | [Formal mathematics](research/FORMAL.md) |
+| **CSU-Core / Ω-ROUTER** | When does algorithm selection outweigh its overhead? | [Adaptive computation](research/COMPUTE.md) |
+| **Ω-GEOMETRY / Ω-RITUAL** | How can geometric structure encode executable constraints? | [Geometry](research/GEOMETRY.md) |
+| **Fractal-Bit / μ-NEXUS** | When does shared context reduce representation cost? | [Compression & memory](research/DATA.md) |
+| **Ω-ACI / Ω-MEMORY** | How can state converge without losing causal semantics? | [Distributed systems](research/DATA.md) |
+| **Ω-CELLULAR / QSAGA** | When do adaptation and prediction outperform fixed policies? | [Adaptive computation](research/COMPUTE.md) |
+| **Ω-QUANTUM / ROOT GUARD** | What can error models and cryptographic evidence actually guarantee? | [Resilience](research/RESILIENCE.md) |
+
+[Explore the complete 20-project atlas →](research/PROJECTS.md)
+
+## Explore the architecture
+
+```mermaid
+flowchart TD
+    A[Research question] --> B[ROOT contracts and budgets]
+    B --> C[Specialized computation]
+    B --> D[Memory and convergence]
+    C --> E[Independent checks]
+    D --> E
+    E --> F[Evidence registry]
+    F --> G[Reproduce or revise]
+    G --> B
+```
+
+## Reproduce in 60 seconds
+
+The public lab uses only the Python standard library. Its reference models are not claims of original invention or substitutes for unpublished implementations.
+
+```bash
+git clone https://github.com/Chaloux666/michael-chaloux-stark.git
+cd michael-chaloux-stark
+python -m unittest discover -s tests -v
+python lab/reference.py
+```
+
+Explore four executable reference mechanisms: budget accounting, observed-remove state convergence, adaptive compression and ideal repetition-code error probabilities. See [lab notes](lab/README.md) and the [experiment protocol](research/METHOD.md).
+
+## Evidence, not hype
+
+- **Public reference** — source and reproduction command in this repository.
+- **Historical report** — a result recorded in the research corpus, not independently reproduced here.
+- **Open question** — requires implementation, formal proof, independent validation or hardware access.
+
+The Riemann hypothesis is not proved here. The quantum examples are classical models, not hardware results. No claim of universal superiority, sentience, or third-party deployment is made.
+
+## Explore the public portfolio
+
+| Repository | Contents |
+|---|---|
+| [SIGMA](https://github.com/Chaloux666/SIGMA) | Angular random-walk prototype and tests |
+| [SIGMA-FRACTAL](https://github.com/Chaloux666/SIGMA-FRACTAL) | Historical geometric research entry |
+| [cosmic-repo](https://github.com/Chaloux666/cosmic-repo) | Historical documentary repository |
+| [Quantum-Fractal 12D / Photonic Processor](Architecture%20Quantum-Fractale%2012D%20et%20Processeur%20Photonique.pdf) | Original historical PDF; not a validated physical processor |
+
+A self-contained [visual atlas](docs/index.html) is provided as an HTML source file. Open locally after cloning, or serve with `python -m http.server 8000 --directory docs`. A hosted GitHub Pages deployment is not asserted.
+
+## For researchers
+
+We welcome counterexamples, stronger baselines, independent reproductions and precise statements of limitations. Start with [CONTRIBUTING.md](CONTRIBUTING.md), [research methodology](research/METHOD.md), [citation metadata](CITATION.cff) and [security reporting](SECURITY.md).
+
+**Attribution:** Michael Chaloux Stark — CSU–Ω / PRC-Ω.  
+**Rights:** publication does not establish a general software or document license. No new license is declared by this revision; existing rights and third-party terms remain applicable. See [RIGHTS.md](RIGHTS.md).

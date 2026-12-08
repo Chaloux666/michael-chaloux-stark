@@ -1,0 +1,9 @@
+# Changelog
+
+## 2026-12-08 — public research portfolio
+
+- Preserve the historical PDF and prior Git history.
+- Add English and French entry points, 20-project atlas, thematic dossiers, evidence ledger and public reference models.
+- Add a static interactive visual atlas and CI checks.
+- Separate public examples from historical reports and open obligations.
+- No new general license, private source release, production certification or independent scientific validation is claimed.
