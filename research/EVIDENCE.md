@@ -9,9 +9,11 @@
 | Observed-remove set | Python source and tests | Finite examples and algebraic set semantics |
 | Inclusive budgets | Python source and boundary tests | Nonnegative integer budget |
 | Adaptive codec | Python source and exact round-trip tests | Shared reference, bounded input, counted headers |
+| Exact spatial index | Python source and scan comparison | Two-dimensional rectangular queries |
+| Online forecasting | Python source and prefix / target tests | Causal synthetic one-step prediction |
 | Repetition error | Exact rational arithmetic and enumeration tests | Ideal independent bit flips and independent common flip |
 
-Run `python -m unittest discover -s tests -v`. Test execution on a given checkout is the evidence, not this table alone.
+Run `python -m unittest discover -s tests -v` and `python -m lab.experiments`. Test execution on a given checkout is the evidence, not this table alone.
 
 ## Historical internal findings — not reproduced in this public repository
 

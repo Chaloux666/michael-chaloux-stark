@@ -17,3 +17,4 @@ jobs:
       - run: python3 -m unittest discover -s tests -v
       - run: python3 lab/reference.py
       - run: python3 -m json.tool research/projects.json > /dev/null
+      - run: python3 -m lab.experiments

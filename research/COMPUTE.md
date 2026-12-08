@@ -15,3 +15,5 @@ A model that is faster on one task can lose on another; selection overhead may r
 [SciPy optimization](https://docs.scipy.org/doc/scipy/reference/optimize.html) · [COCO benchmarking](https://github.com/numbbo/coco)
 
 Public example: [inclusive resource accounting](../lab/reference.py).
+
+The public online forecasting example compares three fixed predictors and an exponential-weight mixture on four synthetic regimes. Its prefix/target tests check for lookahead. Run `python -m lab.experiments`. This is not a reconstruction of QSAGA's historical implementation.

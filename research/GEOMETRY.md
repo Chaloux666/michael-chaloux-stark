@@ -16,3 +16,5 @@
 [Public SIGMA source and tests](https://github.com/Chaloux666/SIGMA) · [Historical SIGMA-FRACTAL](https://github.com/Chaloux666/SIGMA-FRACTAL).
 
 Symbolic geometry can inspire representations; physical or computational advantages require separate tests.
+
+Public reference comparison: `python -m lab.experiments` checks indexed query results against an exhaustive scan and records candidate counts without claiming elapsed-time acceleration.

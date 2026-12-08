@@ -7,3 +7,4 @@
 - Add a static interactive visual atlas and CI checks.
 - Separate public examples from historical reports and open obligations.
 - No new general license, private source release, production certification or independent scientific validation is claimed.
+- Add deterministic spatial, forecasting and codec comparisons, five more test methods and a public research review queue.

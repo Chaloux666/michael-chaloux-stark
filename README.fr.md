@@ -26,9 +26,10 @@ git clone https://github.com/Chaloux666/michael-chaloux-stark.git
 cd michael-chaloux-stark
 python -m unittest discover -s tests -v
 python lab/reference.py
+python -m lab.experiments
 ```
 
-Les expériences sont volontairement petites et lisibles. Elles distinguent modèles idéalisés, résultats rapportés et preuves effectivement vérifiées. Le programme ne revendique ni preuve de l'hypothèse de Riemann, ni résultat quantique matériel, ni supériorité universelle.
+Le second banc compare l'index spatial à un balayage exhaustif, un mélange de prévisions à trois politiques fixes, et les tailles de compression avec et sans coût de référence. Les expériences sont volontairement petites et lisibles. Elles distinguent modèles idéalisés, résultats rapportés et preuves effectivement vérifiées. Le programme ne revendique ni preuve de l'hypothèse de Riemann, ni résultat quantique matériel, ni supériorité universelle.
 
 La [vitrine HTML](docs/index.html) fonctionne localement sans dépendance externe. Le document historique [Architecture Quantum-Fractale 12D et Processeur Photonique](Architecture%20Quantum-Fractale%2012D%20et%20Processeur%20Photonique.pdf) reste intact et n'est pas présenté comme un dispositif construit.
 

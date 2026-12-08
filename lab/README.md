@@ -7,6 +7,11 @@ Run from repository root:
 ```bash
 python -m unittest discover -s tests -v
 python lab/reference.py
+python -m lab.experiments
 ```
 
 No third-party Python packages are required. The demonstration outputs JSON: budget balance, observed-remove convergence, chosen codec size and exact rational error probabilities. The codec demonstration is not a production security boundary: decompression is capped, inputs are limited, and SHA-256 detects accidental mismatch but is not authentication. Unique distributed tags must be allocated outside the OR-set. The quantum calculation is classical and idealized.
+
+## Comparative synthetic experiments
+
+The second command produces deterministic JSON using seeds 1901–1903: 120 spatial queries with exact scan equality, 160 time series across four regimes with three fixed forecasting policies and an online mixture, and 72 codec cases with the shared-reference cost reported separately. Candidate counts are not speedups; matched observations are not matched CPU. The benchmark is a new public reference, not a replay of historical Ω19.

@@ -57,9 +57,10 @@ git clone https://github.com/Chaloux666/michael-chaloux-stark.git
 cd michael-chaloux-stark
 python -m unittest discover -s tests -v
 python lab/reference.py
+python -m lab.experiments
 ```
 
-Explore four executable reference mechanisms: budget accounting, observed-remove state convergence, adaptive compression and ideal repetition-code error probabilities. See [lab notes](lab/README.md) and the [experiment protocol](research/METHOD.md).
+Explore six executable reference mechanisms: budget accounting, observed-remove state convergence, adaptive compression, ideal repetition-code error probabilities, exact spatial indexing and causal online forecasting. See [lab notes](lab/README.md) and the [experiment protocol](research/METHOD.md).
 
 ## Evidence, not hype
 
@@ -82,7 +83,7 @@ A self-contained [visual atlas](docs/index.html) is provided as an HTML source f
 
 ## For researchers
 
-We welcome counterexamples, stronger baselines, independent reproductions and precise statements of limitations. Start with [CONTRIBUTING.md](CONTRIBUTING.md), [research methodology](research/METHOD.md), [citation metadata](CITATION.cff) and [security reporting](SECURITY.md).
+We welcome counterexamples, stronger baselines, independent reproductions and precise statements of limitations. Start with [CONTRIBUTING.md](CONTRIBUTING.md), [research methodology](research/METHOD.md), [review queue](research/REVIEW_QUEUE.md), [citation metadata](CITATION.cff) and [security reporting](SECURITY.md).
 
 **Attribution:** Michael Chaloux Stark — CSU–Ω / PRC-Ω.  
 **Rights:** publication does not establish a general software or document license. No new license is declared by this revision; existing rights and third-party terms remain applicable. See [RIGHTS.md](RIGHTS.md).
