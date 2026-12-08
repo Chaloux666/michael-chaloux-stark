@@ -23,3 +23,7 @@ Run `python -m lab.flagship`. This deterministic campaign demonstrates a typed g
 ## Expansion campaign
 
 `python -m lab.expansion` runs 32 bounded reference demos mapped to the [52-entry qualification registry](../research/expansion/README.md). Each demonstration states its scope; none substitutes for complete original replay.
+
+## New frontiers
+
+`python -m lab.frontiers` runs eight newly authored bounded reference examples. See [the eight research tracks](../research/gallery/FRONTIERS.md). No original archive replay is claimed by this campaign.

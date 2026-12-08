@@ -31,6 +31,12 @@ Le laboratoire public présente vingt familles de recherche, sept dossiers thém
 | Adaptation | Ω-CELLULAR, QSAGA |
 | Résilience | Ω-QUANTUM, ROOT GUARD, Trust Continuity, Ω-SENTINEL |
 
+## Galerie scientifique — 80 dossiers individuels
+
+[Pages et graphiques de chaque projet](research/gallery/README.md) · [Galerie interactive](docs/gallery.html) · [Huit nouvelles pistes](research/gallery/FRONTIERS.md).
+
+Chaque fiche présente la question scientifique, le mécanisme, le schéma, l'état des sources, la reproduction et les limites. Les 80 fiches incluent des familles et sous-projets qui se recouvrent. Les huit nouvelles références sont exécutables avec `python -m lab.frontiers`, sans prétendre restaurer les moteurs originaux.
+
 ## Expansion : 52 entrées de recherche
 
 [Registre détaillé](research/expansion/README.md) · [Audit des sources](research/expansion/SOURCE_AUDIT.md) · [Atlas interactif](docs/expansion.html). Les 52 entrées comprennent des sous-projets des vingt programmes initiaux. Les 32 démonstrations sont des modèles de référence bornés, pas les moteurs historiques complets. Les archives originales restent privées avant revue.

@@ -37,3 +37,5 @@ A curated index of research lines, not a count of validated products. Public ref
 ## Expanded historical research index
 
 [52 curated research entries](expansion/README.md) with original-source status and shared public demos. These overlap the flagship programs and are not counted as independent validated technologies.
+
+[Complete 80-dossier research gallery](gallery/README.md) — individual graphics and eight additional tracks.

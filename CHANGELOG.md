@@ -12,3 +12,4 @@
 - Credit the Michael Chaloux Stark × ChatGPT collaboration and document the human–AI coevolution protocol, responsibility boundaries and proposed controlled comparison.
 - Stage the 52-entry research expansion, 32 bounded reference demos, source recovery audit, registry tests and searchable HTML atlas.
 - Record 94 successful selected historical tests across five archive families; distinguish source recovery from public reference validation.
+- Add an 80-dossier gallery with individual SVGs, eight additional research tracks, a searchable browser view, and tests for catalog coverage, SVG parsing, links and the new reference campaign.

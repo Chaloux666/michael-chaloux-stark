@@ -40,6 +40,16 @@ CSU–Ω explores how specialized computational components can cooperate under e
 
 This repository is the public research entrance. Historical implementations and private evidence are **not automatically released**. Public reference experiments are small, inspectable and clearly separated from the original research branches.
 
+## Research gallery — 80 individual dossiers
+
+[Explore every project page and graphic](research/gallery/README.md) · [Interactive gallery (HTML)](docs/gallery.html) · [Eight new research tracks](research/gallery/FRONTIERS.md)
+
+Each dossier includes a research question, mechanism, visual pipeline, evidence status, falsification experiment and limitations. Twenty flagship entries, 52 expansion entries and eight additional historical research tracks overlap; they are not 80 independent inventions.
+
+```bash
+python -m lab.frontiers
+```
+
 ## Expanded research atlas — 52 curated entries
 
 [Qualification registry](research/expansion/README.md) · [Source recovery audit](research/expansion/SOURCE_AUDIT.md) · [Interactive expansion atlas](docs/expansion.html)
