@@ -15,3 +15,7 @@ No third-party Python packages are required. The demonstration outputs JSON: bud
 ## Comparative synthetic experiments
 
 The second command produces deterministic JSON using seeds 1901–1903: 120 spatial queries with exact scan equality, 160 time series across four regimes with three fixed forecasting policies and an online mixture, and 72 codec cases with the shared-reference cost reported separately. Candidate counts are not speedups; matched observations are not matched CPU. The benchmark is a new public reference, not a replay of historical Ω19.
+
+## Flagship reference experiments
+
+Run `python -m lab.flagship`. This deterministic campaign demonstrates a typed grid compiler, a counterexample to a toy non-monotone score, bounded mutation lineage and canonical evidence hashing. Read [the flagship research dossier](../research/FLAGSHIP.md) for assumptions and limitations.

@@ -4,6 +4,12 @@
 
 [English](README.md) · [Atlas des projets](research/PROJECTS.md) · [Résultats et limites](research/EVIDENCE.md) · [Contribuer](CONTRIBUTING.md)
 
+## Défi public : réfuter la règle, pas seulement le code
+
+[![Défi Break-It](assets/break-it.svg)](research/CHALLENGE.md)
+
+Quatre axes distinctifs : géométrie exécutable, méta-vérification, évolution bornée et fédération de preuves. Le [laboratoire interactif](docs/playground.html) illustre trois mécanismes ; le [défi scientifique](research/CHALLENGE.md) invite à les réfuter et les améliorer. [Dossier de recherche](research/FLAGSHIP.md) · [Textes à partager](research/SHARE.md).
+
 ## Une architecture de recherche auditable
 
 Le programme CSU–Ω étudie la composition de moteurs spécialisés : optimisation, géométrie computationnelle, mémoire, systèmes distribués, cryptographie, vérification formelle et simulation. Chaque hypothèse doit être reliée à son domaine, à une méthode de réfutation, à une référence comparative et à une mesure reproductible.
@@ -27,6 +33,7 @@ cd michael-chaloux-stark
 python -m unittest discover -s tests -v
 python lab/reference.py
 python -m lab.experiments
+python -m lab.flagship
 ```
 
 Le second banc compare l'index spatial à un balayage exhaustif, un mélange de prévisions à trois politiques fixes, et les tailles de compression avec et sans coût de référence. Les expériences sont volontairement petites et lisibles. Elles distinguent modèles idéalisés, résultats rapportés et preuves effectivement vérifiées. Le programme ne revendique ni preuve de l'hypothèse de Riemann, ni résultat quantique matériel, ni supériorité universelle.

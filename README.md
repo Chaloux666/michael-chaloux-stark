@@ -14,6 +14,18 @@ Independent research in auditable computational architectures.
 
 </div>
 
+## The flagship: break the rule, not just the code
+
+[![Break-It Challenge — a better result can receive a worse score](assets/break-it.svg)](research/CHALLENGE.md)
+
+Can a system improve its own methods while preserving verifiable contracts? Explore four concrete directions: **executable geometry, meta-verification, bounded evolution, and evidence federation**. A small decision-score counterexample makes the problem tangible.
+
+[Four research directions](research/FLAGSHIP.md) · [Break-It Challenge](research/CHALLENGE.md) · [Interactive playground (HTML source)](docs/playground.html) · [Share kit](research/SHARE.md)
+
+```bash
+python -m lab.flagship
+```
+
 ## Research vision
 
 CSU–Ω explores how specialized computational components can cooperate under explicit contracts, measurable resource budgets and falsifiable claims. The aim is not to declare a universally superior algorithm, but to identify where composition, adaptation and verification improve a precisely defined task.
@@ -58,9 +70,10 @@ cd michael-chaloux-stark
 python -m unittest discover -s tests -v
 python lab/reference.py
 python -m lab.experiments
+python -m lab.flagship
 ```
 
-Explore six executable reference mechanisms: budget accounting, observed-remove state convergence, adaptive compression, ideal repetition-code error probabilities, exact spatial indexing and causal online forecasting. See [lab notes](lab/README.md) and the [experiment protocol](research/METHOD.md).
+Explore six foundational reference mechanisms, plus the flagship experiments: budget accounting, observed-remove state convergence, adaptive compression, ideal repetition-code error probabilities, exact spatial indexing and causal online forecasting. See [lab notes](lab/README.md) and the [experiment protocol](research/METHOD.md).
 
 ## Evidence, not hype
 
@@ -79,7 +92,7 @@ The Riemann hypothesis is not proved here. The quantum examples are classical mo
 | [cosmic-repo](https://github.com/Chaloux666/cosmic-repo) | Historical documentary repository |
 | [Quantum-Fractal 12D / Photonic Processor](Architecture%20Quantum-Fractale%2012D%20et%20Processeur%20Photonique.pdf) | Original historical PDF; not a validated physical processor |
 
-A self-contained [visual atlas](docs/index.html) is provided as an HTML source file. Open locally after cloning, or serve with `python -m http.server 8000 --directory docs`. A hosted GitHub Pages deployment is not asserted.
+A self-contained [visual atlas](docs/index.html) is provided as an HTML source file. Open locally after cloning, or serve with `python -m http.server 8000 --directory docs`. A hosted GitHub Pages deployment is not asserted. Open `http://localhost:8000/playground.html` for the interactive flagship.
 
 ## For researchers
 
