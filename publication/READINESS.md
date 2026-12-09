@@ -86,3 +86,13 @@ This index separates public documentation, reproduction commands and release app
 | N08 | Historical Interaction Atlas | Existing command in catalog |
 
 New bounded references: `python -m lab.publication_references` and `python -m unittest discover -s tests -p test_publication_references.py -v`. The scalar Schur certificate, reversible integer residual and pure finite affine composition are teaching examples; not recovered historical software, Lean certification, or distributed execution. See [machine-readable readiness](readiness.json) and [release gate](PUBLICATION-GATE.md).
+
+
+## External executable references / Références exécutables externes
+
+F10 has no command in this laboratory but has two separate public repositories. Use their own pinned candidate revisions and tests rather than copying their code into this project:
+
+- [SIGMA](https://github.com/Chaloux666/SIGMA/tree/bf7285e4daef14943da7c6d5755e027e4ef8a1a9) — qualification [48191279170](https://github.com/Chaloux666/SIGMA/actions/runs/48191279170), Linux/Windows/macOS candidate evidence; no final license or release claimed.
+- [SIGMA-FRACTAL](https://github.com/Chaloux666/SIGMA-FRACTAL/tree/5a8d3793f3851a615eeb36cdf926ebc129385219) — qualification [48191287550](https://github.com/Chaloux666/SIGMA-FRACTAL/actions/runs/48191287550), finite Sierpiński carpet reference; distinct from SIGMA angular walk.
+
+Q51 and Q52 remain documentary only until the original operating environment and integration hub are recovered. The remaining research frontiers are not released as complete software simply by supplying a demonstration. This index does not grant redistribution rights.
