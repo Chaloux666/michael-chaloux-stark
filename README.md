@@ -10,7 +10,7 @@
 
 Independent research in auditable computational architectures.
 
-[Research atlas](research/PROJECTS.md) · [Evidence & benchmarks](research/EVIDENCE.md) · [Run the lab](#reproduce-in-60-seconds) · [Research collaboration](CONTRIBUTING.md) · [Français](README.fr.md)
+[Start here — one experiment](START-HERE.md) · [Research atlas](research/PROJECTS.md) · [Evidence & benchmarks](research/EVIDENCE.md) · [Run the lab](#reproduce-in-60-seconds) · [Research collaboration](CONTRIBUTING.md) · [Français](README.fr.md)
 
 ![Research stage](https://img.shields.io/badge/stage-experimental-amber) ![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB) ![Reproducibility](https://img.shields.io/badge/method-reproducible-087E8B)
 
