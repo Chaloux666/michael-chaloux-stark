@@ -48,6 +48,8 @@ The current campaign expands signed affine error propagation, modular polynomial
 
 ## Research gallery — 80 individual dossiers
 
+[Research topology generator](tools/research_topology.py) — ten scientific reading routes across the entire gallery, exact shared-demo label relations, and a machine-readable graph in the generated site preview. These are editorial connections, not verified runtime dependencies.
+
 [Publication readiness — all 80 dossiers](publication/READINESS.md) · [Three new bounded reference experiments](lab/publication_references.py). These are reference candidates, not releases of historical private implementations.
 
 [Explore every project page and graphic](research/gallery/README.md) · [Interactive gallery (HTML)](docs/gallery.html) · [Eight new research tracks](research/gallery/FRONTIERS.md)
