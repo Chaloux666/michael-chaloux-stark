@@ -14,7 +14,7 @@ with http.server.ThreadingHTTPServer(("127.0.0.1",0),functools.partial(Quiet,dir
         for width in (390,1280):
             p=browser.new_page(viewport={"width":width,"height":900});errors=[]
             p.on("pageerror",lambda err:errors.append(str(err)))
-            for path in ("index.html","fr.html","demos.html","visibility.html","evidence.html"):
+            for path in ("index.html","fr.html","demos.html","visibility.html","evidence.html","topology.html"):
                 assert p.goto(base+"/"+path).status==200
                 assert p.locator("h1").count()==1
                 assert p.evaluate("document.documentElement.scrollWidth <= innerWidth")
@@ -24,6 +24,10 @@ with http.server.ThreadingHTTPServer(("127.0.0.1",0),functools.partial(Quiet,dir
                     assert p.locator("#count").inner_text()=="0 / 80"
                     p.locator("#search").fill("")
                     assert p.locator("#count").inner_text()=="80 / 80"
+                if path=="topology.html":
+                    assert p.locator(".route").count()==10
+                    assert p.locator(".domain").count()==18
+                    assert len(set(p.locator(\'a[href^="projects/"]\').evaluate_all("(els) => els.map(e => e.getAttribute(\'href\'))")))==80
                 if path=="demos.html":
                     p.locator("#pattern").fill("ABC")
                     assert "3 pattern bytes" in p.locator("#period").inner_text()
