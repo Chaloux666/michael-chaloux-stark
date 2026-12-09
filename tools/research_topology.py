@@ -50,6 +50,29 @@ def topology(rows):
                       "editorial_route_steps":sum(e["kind"]=="editorial_reading_order" for e in edges),
                       "reading_routes":len(paths)}}
 
+
+def graph_svg(data):
+    import math
+    nodes={n["id"]:n for n in data["nodes"]}
+    order=[i for ids in data["domains"].values() for i in ids]
+    pos={i:(450+340*math.cos(2*math.pi*k/len(order)-math.pi/2),
+            450+340*math.sin(2*math.pi*k/len(order)-math.pi/2))
+         for k,i in enumerate(order)}
+    svg=['<svg viewBox="0 0 900 900" role="group" aria-label="Research network; links represent shared demo labels or reading order, not runtime dependencies" xmlns="http://www.w3.org/2000/svg" style="display:block;width:100%;height:auto">']
+    svg.append('<circle cx="450" cy="450" r="340" fill="none" stroke="#39566c"/>')
+    for edge in data["edges"]:
+        x,y=pos[edge["a"]]; u,v=pos[edge["b"]]
+        shared=edge["kind"]=="shared_demo_label"
+        color="#8fe8d4" if shared else "#f5c181"
+        dash=' stroke-dasharray="5 4"' if shared else ''
+        svg.append(f'<line x1="{x:.2f}" y1="{y:.2f}" x2="{u:.2f}" y2="{v:.2f}" stroke="{color}" stroke-opacity=".40"{dash}/>')
+    for i in order:
+        x,y=pos[i]
+        tx=450+(x-450)*1.10;ty=450+(y-450)*1.10
+        svg.append(f'<a class="network-node" href="projects/{escape(i)}.html" aria-label="{escape(nodes[i]["name"],quote=True)}"><title>{escape(nodes[i]["name"])}</title><circle cx="{x:.2f}" cy="{y:.2f}" r="9" fill="#15283a" stroke="#8fe8d4" stroke-width="2"/><text x="{tx:.2f}" y="{ty:.2f}" text-anchor="middle" dominant-baseline="middle" fill="#eef5ff" font-size="12">{escape(i)}</text></a>')
+    svg.append('</svg>')
+    return ''.join(svg)
+
 def render(data):
     e=escape
     nodes={n["id"]:n for n in data["nodes"]}
@@ -59,6 +82,7 @@ def render(data):
     body='<h1>Research topology / Topologie du corpus</h1>'
     body+='<p>Explore the structure behind 80 public research dossiers. The routes are editorial reading paths, not verified implementation dependencies. Shared demo labels are not independent experiments.</p>'
     body+='<div class="grid">'+''.join(f'<article><strong>{v}</strong><p>{e(k.replace("_"," "))}</p></article>' for k,v in c.items())+'</div>'
+    body+='<h2>Corpus network / Réseau du corpus</h2><p>Amber solid lines: editorial reading order. Mint dashed lines: exact shared demo labels. Select a node or use the text routes below.</p>'+graph_svg(data)
     body+='<h2>Ten scientific reading routes / Dix parcours scientifiques</h2>'
     for p in data["paths"]:
         body+=f'<article class="route"><h3>{e(p["title"])}</h3><ol>'+''.join(f'<li>{link(i)}</li>' for i in p["nodes"])+'</ol></article>'
