@@ -27,7 +27,7 @@ with http.server.ThreadingHTTPServer(("127.0.0.1",0),functools.partial(Quiet,dir
                 if path=="topology.html":
                     assert p.locator(".route").count()==10
                     assert p.locator(".domain").count()==18
-                    assert len(set(p.locator(\'a[href^="projects/"]\').evaluate_all("(els) => els.map(e => e.getAttribute(\'href\'))")))==80
+                    assert len(set(p.locator('a[href^="projects/"]').evaluate_all("(els) => els.map(e => e.getAttribute('href'))")))==80
                 if path=="demos.html":
                     p.locator("#pattern").fill("ABC")
                     assert "3 pattern bytes" in p.locator("#period").inner_text()
