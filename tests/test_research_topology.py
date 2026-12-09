@@ -19,6 +19,7 @@ class TopologyTest(unittest.TestCase):
     def test_routes(self):
         ids={r["id"] for r in self.rows}
         self.assertEqual(len(self.data["paths"]),10)
+        self.assertEqual({i for p in self.data["paths"] for i in p["nodes"]},ids)
         self.assertTrue(all(set(p["nodes"])<=ids for p in self.data["paths"]))
         self.assertTrue(all(e["kind"] in {"shared_demo_label","editorial_reading_order"} for e in self.data["edges"]))
     def test_invalid_catalog(self):
