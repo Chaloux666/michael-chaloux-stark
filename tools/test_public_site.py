@@ -35,6 +35,9 @@ with http.server.ThreadingHTTPServer(("127.0.0.1",0),functools.partial(Quiet,dir
             assert p.goto(base+"/projects/"+f.name).status==200
             assert p.locator("h1").count()==1
             assert p.locator('img').evaluate('(img) => img.complete && img.naturalWidth > 0')
+            assert p.locator('meta[property="og:title"]').get_attribute('content')==p.title()
+            assert p.locator('meta[property="og:description"]').get_attribute('content')
+            assert p.locator('meta[name="twitter:card"]').get_attribute('content')=='summary'
         assert len(list((site/"projects").glob("*.html")))==80
         browser.close()
     server.shutdown()
