@@ -26,6 +26,7 @@ with http.server.ThreadingHTTPServer(("127.0.0.1",0),functools.partial(Quiet,dir
                     assert p.locator("#count").inner_text()=="80 / 80"
                 if path=="topology.html":
                     assert p.locator(".route").count()==10
+                    assert p.locator(".network-node").count()==80
                     assert p.locator(".domain").count()==18
                     assert len(set(p.locator('a[href^="projects/"]').evaluate_all("(els) => els.map(e => e.getAttribute('href'))")))==80
                 if path=="demos.html":
