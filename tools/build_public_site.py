@@ -1,5 +1,6 @@
 """Build a standalone public site only from the already-public gallery catalog."""
 import html,json,pathlib,shutil,re,hashlib
+from research_topology import topology, render
 ROOT=pathlib.Path(__file__).resolve().parents[1]
 G=ROOT/"research/gallery"
 OUT=ROOT/"_site"
@@ -14,7 +15,10 @@ def build():
     expected={*(f"F{i:02}" for i in range(1,21)),*(f"Q{i:02}" for i in range(1,53)),*(f"N{i:02}" for i in range(1,9))}
     if len(rows)!=80 or {r["id"] for r in rows}!=expected:raise ValueError("catalog identity mismatch")
     write("style.css","*{box-sizing:border-box}body{margin:0;background:#0b1726;color:#eef5ff;font:16px/1.6 system-ui}main{max-width:1080px;margin:auto;padding:28px 20px}h1{font-size:clamp(2rem,5vw,3.6rem);line-height:1.1}a{color:#8fe8d4}a:focus-visible,input:focus-visible{outline:3px solid #f5c181}p{max-width:85ch}article{background:#15283a;border:1px solid #39566c;border-radius:12px;padding:16px;margin:12px 0}small{color:#b8cadc}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(240px,100%),1fr));gap:12px}input{font:inherit;padding:10px;width:100%;max-width:560px}img,svg,canvas{max-width:100%;height:auto}pre{white-space:pre-wrap;overflow-wrap:anywhere}footer{border-top:1px solid #39566c;margin-top:40px;padding:16px 0}table{border-collapse:collapse;width:100%}td,th{padding:8px;border-bottom:1px solid #39566c;text-align:left}nav{display:flex;flex-wrap:wrap;gap:12px}")
-    nav='<nav><a href="index.html">Research / Recherche</a><a href="fr.html" lang="fr">Français</a><a href="demos.html">Demos / Démonstrations</a><a href="visibility.html">Visibility / Visibilité</a><a href="evidence.html">Evidence / Preuves</a></nav>'
+    nav='<nav><a href="index.html">Research / Recherche</a><a href="fr.html" lang="fr">Français</a><a href="demos.html">Demos / Démonstrations</a><a href="visibility.html">Visibility / Visibilité</a><a href="evidence.html">Evidence / Preuves</a><a href="topology.html">Topology / Topologie</a></nav>'
+    graph=topology(rows)
+    write("topology.json",json.dumps(graph,ensure_ascii=False,indent=2)+"\n")
+    write("topology.html",page("CSU–Ω | Research topology","Explore ten scientific reading routes and shared reference labels across 80 dossiers.",nav+render(graph)))
     cards=[]
     for r in rows:
         i=r["id"]; name=e(r["name"])
