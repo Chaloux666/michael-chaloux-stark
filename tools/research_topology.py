@@ -5,15 +5,15 @@ from html import escape
 import json
 
 PATHS = (
-    ("P01", "Exact bounds / Bornes exactes", ("Q01","Q03","N01","Q04","F02","F01")),
-    ("P02", "Adaptive economy / Économie adaptative", ("Q11","Q10","F05","F06","Q17","Q18","F17")),
-    ("P03", "Semantic compilation / Compilation sémantique", ("Q20","Q22","Q23","N03","Q07","Q08","F04")),
+    ("P01", "Exact bounds / Bornes exactes", ("Q01","Q02","Q03","N01","Q04","Q05","Q06","F02","F01")),
+    ("P02", "Adaptive economy / Économie adaptative", ("Q11","Q10","F05","F06","Q17","Q18","F07","F17")),
+    ("P03", "Semantic compilation / Compilation sémantique", ("Q20","Q22","Q23","N03","Q07","Q08","Q09","F04")),
     ("P04", "Geometry / Géométrie", ("Q42","F08","F09","Q43","F10","F11","Q12")),
     ("P05", "Reconstructible memory / Mémoire reconstructible", ("Q29","Q30","Q32","Q33","F14","F12","F13","Q31")),
-    ("P06", "Evidence and recovery / Preuves et reprise", ("Q25","Q26","Q27","F19","F03","F15","N06","N07")),
+    ("P06", "Evidence and recovery / Preuves et reprise", ("Q25","Q26","Q27","F19","F20","F03","F15","N06","N07")),
     ("P07", "Learning and representation / Apprentissage", ("Q13","Q14","Q15","Q16","Q17","Q19","N05")),
     ("P08", "Evolution and prediction / Évolution et prévision", ("Q21","Q24","F16","F17","Q28","N04","Q45","Q48")),
-    ("P09", "Signals and simulations / Signaux et simulations", ("Q34","Q35","Q36","Q37","Q38","Q39","Q40","Q41","F18")),
+    ("P09", "Signals and simulations / Signaux et simulations", ("Q34","Q35","Q36","Q37","Q38","Q39","Q40","Q41","Q44","F18")),
     ("P10", "Knowledge interfaces / Interfaces de connaissance", ("N02","Q49","Q50","Q51","Q52","N08","Q47","Q46")),
 )
 
@@ -39,6 +39,8 @@ def topology(rows):
         paths.append({"id":i,"title":title,"nodes":list(ids),"kind":"editorial_reading_order"})
         for a,b in zip(ids,ids[1:]):
             edges.append({"a":a,"b":b,"kind":"editorial_reading_order","basis":i})
+    if {i for p in paths for i in p["nodes"]}!=set(nodes):
+        raise ValueError("reading routes do not cover catalog")
     return {"schema":"csu-public-topology/1","scope":"Shared catalog demo labels and editorial reading routes; not runtime dependencies or proof implications.",
             "nodes":list(nodes.values()),"domains":dict(sorted(domains.items())),
             "paths":paths,"edges":edges,
