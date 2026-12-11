@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SIGMA release candidate qualification | CSU–Ω</title>
+  <style>
+    :root { color-scheme: dark; background: #091321; color: #e7f1fd; }
+    body { margin: 0 auto; padding: 2rem 1rem; max-width: 52rem; font: 1rem/1.6 system-ui, sans-serif; }
+    a { color: #74e4d0; }
+    h1, h2 { line-height: 1.2; }
+    code { overflow-wrap: anywhere; }
+    pre { overflow-x: auto; padding: 1rem; background: #142339; border: 1px solid #38516b; }
+    .results { overflow-x: auto; }
+    table { width: 100%; border-collapse: collapse; }
+    th, td { padding: .45rem; text-align: left; border-bottom: 1px solid #38516b; }
+  </style>
+</head>
+<body>
+<main>
+  <nav aria-label="Atlas"><a href="index.html">Research atlas</a></nav>
+  <h1>SIGMA release candidate qualification</h1>
+  <p>SIGMA is a Python and NumPy SDK for seeded planar angular walks. This report records a local Cloud qualification on Linux x86-64 on 11 December 2026.</p>
+  <p>Candidate <code>csu-sigma 0.2.0rc1</code>, from
+    <a href="https://github.com/Chaloux666/SIGMA/commit/d9449d3c91f02244021c4c57639330125e727145"><code>d9449d3c91f02244021c4c57639330125e727145</code></a>.
+    The wheel below was built from source. The report makes no claim about a package registry release.</p>
+
+  <h2>Qualification results</h2>
+  <div class="results"><table>
+    <thead>
+      <tr><th scope="col">Python</th><th scope="col">Tests passed</th><th scope="col">Mutants detected</th><th scope="col">Coverage</th><th scope="col">Repeat build</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>3.12.14</td><td>21/21</td><td>4/4</td><td>91%</td><td>Identical</td></tr>
+      <tr><td>3.13.5</td><td>21/21</td><td>4/4</td><td>91%</td><td>Identical</td></tr>
+    </tbody>
+  </table></div>
+  <p>Both Python versions produced the same wheel SHA-256:
+    <code>3ab360d8b66594405378f11a95bafc90a003a949336caadee9e002e4077a53f0</code>.
+    Both CLI runs returned the endpoint <code>[667.0, -5.19615242270663]</code> for 1,000 steps with seed 42.</p>
+  <p><a href="sigma-qualification.json">Raw qualification results (JSON)</a> include the benchmark samples, mutation outcomes, coverage totals and CLI output.</p>
+
+  <h2>Reproduce the qualification</h2>
+  <p>Run these commands in a disposable checkout on Linux x86-64. Repeat with <code>python3.13</code> in a second clean checkout to cover both Python versions.</p>
+  <pre><code>git clone https://github.com/Chaloux666/SIGMA.git sigma-qualification
+cd sigma-qualification
+git checkout --detach d9449d3c91f02244021c4c57639330125e727145
+python3.12 -m venv .venv
+. .venv/bin/activate
+export SOURCE_DATE_EPOCH=$(git show -s --format=%ct HEAD)
+python -m pip install --only-binary=:all: --require-hashes -r ci-linux-x86_64.lock
+python -m pip check
+python -m unittest discover -v
+python -m benchmark_sigma
+python -m benchmark_adaptive
+python -m mutation_sigma
+python -m coverage run --branch --source=src -m unittest discover
+python -m coverage json -o coverage-evidence.json
+python -m pip wheel --no-deps --no-build-isolation -w dist .
+python -m pip wheel --no-deps --no-build-isolation -w replay .
+cmp dist/*.whl replay/*.whl
+sha256sum dist/*.whl
+python -m pip install --no-deps dist/*.whl
+csu-sigma --steps 1000 --seed 42</code></pre>
+  <p>Benchmark timings depend on the machine and its load. Use the benchmark output as a record of the run environment.</p>
+</main>
+</body>
+</html>
