@@ -124,7 +124,7 @@ The Riemann hypothesis is not proved here. The quantum examples are classical mo
 
 | Repository | Contents |
 |---|---|
-| [SIGMA](https://github.com/Chaloux666/SIGMA) | Angular random-walk prototype and tests |
+| [SIGMA](https://github.com/Chaloux666/SIGMA) | Angular random-walk SDK and [release candidate qualification](docs/sigma-qualification.html) |
 | [SIGMA-FRACTAL](https://github.com/Chaloux666/SIGMA-FRACTAL) | Historical geometric research entry |
 | [cosmic-repo](https://github.com/Chaloux666/cosmic-repo) | Historical documentary repository |
 | [Quantum-Fractal 12D / Photonic Processor](Architecture%20Quantum-Fractale%2012D%20et%20Processeur%20Photonique.pdf) | Original historical PDF; not a validated physical processor |
