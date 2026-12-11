@@ -10,7 +10,7 @@
 
 Independent research in auditable computational architectures.
 
-[Research atlas](research/PROJECTS.md) · [Evidence & benchmarks](research/EVIDENCE.md) · [Run the lab](#reproduce-in-60-seconds) · [Research collaboration](CONTRIBUTING.md) · [Français](README.fr.md)
+[Start here — one experiment](START-HERE.md) · [Research atlas](research/PROJECTS.md) · [Evidence & benchmarks](research/EVIDENCE.md) · [Run the lab](#reproduce-in-60-seconds) · [Research collaboration](CONTRIBUTING.md) · [Français](README.fr.md)
 
 ![Research stage](https://img.shields.io/badge/stage-experimental-amber) ![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB) ![Reproducibility](https://img.shields.io/badge/method-reproducible-087E8B)
 
@@ -47,6 +47,10 @@ This repository is the public research entrance. Historical implementations and 
 The current campaign expands signed affine error propagation, modular polynomial certification and IAAFT surrogate fidelity. [Results and four scientific graphs](research/studies/README.md): 4096 exact corner checks, 192 incremental comparisons, 364 active grid points, 32 surrogate series. [Audit snapshot](research/maintenance/audit-snapshot.json). Every tracked file is included in the automated structural audit. Open obligations remain visible; no claim of complete historical qualification.
 
 ## Research gallery — 80 individual dossiers
+
+[Research topology generator](tools/research_topology.py) — ten scientific reading routes across the entire gallery, exact shared-demo label relations, and a machine-readable graph in the generated site preview. These are editorial connections, not verified runtime dependencies.
+
+[Publication readiness — all 80 dossiers](publication/READINESS.md) · [Three new bounded reference experiments](lab/publication_references.py). These are reference candidates, not releases of historical private implementations.
 
 [Explore every project page and graphic](research/gallery/README.md) · [Interactive gallery (HTML)](docs/gallery.html) · [Eight new research tracks](research/gallery/FRONTIERS.md)
 
@@ -124,7 +128,7 @@ The Riemann hypothesis is not proved here. The quantum examples are classical mo
 
 | Repository | Contents |
 |---|---|
-| [SIGMA](https://github.com/Chaloux666/SIGMA) | Angular random-walk prototype and tests |
+| [SIGMA](https://github.com/Chaloux666/SIGMA) | Angular random-walk SDK and [release candidate qualification](docs/sigma-qualification.html) |
 | [SIGMA-FRACTAL](https://github.com/Chaloux666/SIGMA-FRACTAL) | Historical geometric research entry |
 | [cosmic-repo](https://github.com/Chaloux666/cosmic-repo) | Historical documentary repository |
 | [Quantum-Fractal 12D / Photonic Processor](Architecture%20Quantum-Fractale%2012D%20et%20Processeur%20Photonique.pdf) | Original historical PDF; not a validated physical processor |
