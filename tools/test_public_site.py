@@ -14,11 +14,12 @@ with http.server.ThreadingHTTPServer(("127.0.0.1",0),functools.partial(Quiet,dir
         for width in (390,1280):
             p=browser.new_page(viewport={"width":width,"height":900});errors=[]
             p.on("pageerror",lambda err:errors.append(str(err)))
-            for path in ("index.html","fr.html","demos.html","visibility.html","evidence.html","topology.html"):
+            for path in ("index.html","fr.html","demos.html","visibility.html","evidence.html","topology.html","start.html"):
                 assert p.goto(base+"/"+path).status==200
                 assert p.locator("h1").count()==1
                 assert p.evaluate("document.documentElement.scrollWidth <= innerWidth")
                 if path in ("index.html","fr.html"):
+                    assert p.locator('a[href="start.html"]').count() == 1
                     assert p.locator(".entry").count()==80
                     p.locator("#search").fill("not-a-research-entry-666111")
                     assert p.locator("#count").inner_text()=="0 / 80"
