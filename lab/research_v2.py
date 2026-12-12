@@ -132,20 +132,23 @@ def spectral_error(x,target):
 def iaaft(x,seed,iterations=20):
     need(4<=len(x)<=128 and 1<=iterations<=100 and all(isfinite(v) for v in x))
     sorted_x=sorted(x)
-    target=spectrum(x)
+    # Normalize only the spectral computation; preserve original sample values.
+    scale=max(map(abs,x)) or 1
+    def normalized(values):return [v/scale for v in values]
+    target=spectrum(normalized(x))
     y=list(x);Random(seed).shuffle(y)
-    best=list(y);initial=error=spectral_error(y,target)
+    best=list(y);initial=error=spectral_error(normalized(y),target)
     for _ in range(iterations):
-        yf=dft(y)
+        yf=dft(normalized(y))
         # Real input gives conjugate symmetry; tolerate roundoff in inverse.
         p=[v/abs(v) if abs(v)>1e-12 else 1+0j for v in yf]
         z=idft([a*b for a,b in zip(target,p)])
         order=sorted(range(len(x)),key=lambda i:(z[i],i))
         y=[0]*len(x)
         for i,v in zip(order,sorted_x):y[i]=v
-        current=spectral_error(y,target)
+        current=spectral_error(normalized(y),target)
         if current<error:best=list(y);error=current
-    need(sorted(best)==sorted_x and error<=initial)
+    need(sorted(best)==sorted_x and isfinite(initial) and isfinite(error) and error<=initial)
     return best,initial,error
 
 def surrogate_campaign():

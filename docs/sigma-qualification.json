@@ -1,0 +1,573 @@
+{
+  "commit": "d9449d3c91f02244021c4c57639330125e727145",
+  "date": "2026-12-11",
+  "platform": "Linux x86-64",
+  "runs": [
+    {
+      "python": "3.12.14",
+      "tests_passed": 21,
+      "mutations": [
+        {
+          "mutant": "budget_off_by_one",
+          "killed": true
+        },
+        {
+          "mutant": "drop_carry",
+          "killed": true
+        },
+        {
+          "mutant": "accept_boolean",
+          "killed": true
+        },
+        {
+          "mutant": "allow_missing_seed",
+          "killed": true
+        }
+      ],
+      "coverage": {
+        "covered_lines": 69,
+        "num_statements": 77,
+        "percent_covered": 91.2621359223301,
+        "percent_covered_display": "91",
+        "missing_lines": 8,
+        "excluded_lines": 0,
+        "num_branches": 26,
+        "num_partial_branches": 1,
+        "covered_branches": 25,
+        "missing_branches": 1
+      },
+      "list_benchmark": {
+        "python": "3.12.14",
+        "numpy": "2.2.6",
+        "machine": "x86_64",
+        "scope": "same seeded list outputs; tracemalloc is not RSS",
+        "rows": [
+          {
+            "steps": 100,
+            "samples_ms": {
+              "reference": [
+                0.616448,
+                0.471291,
+                0.570049,
+                0.434246,
+                0.468808
+              ],
+              "vectorized": [
+                0.062713,
+                0.022633,
+                0.038447,
+                0.0198,
+                0.022063
+              ]
+            },
+            "median_ms": {
+              "reference": 0.471291,
+              "vectorized": 0.022633
+            },
+            "speedup": 20.823178544603014,
+            "tracemalloc_peak_bytes": {
+              "reference": 8705,
+              "vectorized": 7110
+            }
+          },
+          {
+            "steps": 10000,
+            "samples_ms": {
+              "reference": [
+                43.801371,
+                123.214989,
+                43.60579,
+                139.723991,
+                47.27927
+              ],
+              "vectorized": [
+                0.383751,
+                0.331273,
+                0.414718,
+                0.428148,
+                0.438924
+              ]
+            },
+            "median_ms": {
+              "reference": 47.27927,
+              "vectorized": 0.414718
+            },
+            "speedup": 114.00341919087187,
+            "tracemalloc_peak_bytes": {
+              "reference": 652577,
+              "vectorized": 878310
+            }
+          },
+          {
+            "steps": 100000,
+            "samples_ms": {
+              "reference": [
+                545.162065,
+                505.30407,
+                499.626007,
+                467.714762,
+                451.983065
+              ],
+              "vectorized": [
+                4.777025,
+                5.874871,
+                6.587542,
+                3.628294,
+                3.883515
+              ]
+            },
+            "median_ms": {
+              "reference": 499.626007,
+              "vectorized": 4.777025
+            },
+            "speedup": 104.58936409166793,
+            "tracemalloc_peak_bytes": {
+              "reference": 6404193,
+              "vectorized": 8798310
+            }
+          }
+        ]
+      },
+      "array_benchmark": {
+        "numpy": "2.2.6",
+        "python": "3.12.14",
+        "rows": [
+          {
+            "n": 10000,
+            "engine": "numpy_full",
+            "median_ms": 0.324594,
+            "samples_ms": [
+              0.386926,
+              0.361268,
+              0.324594,
+              0.311874,
+              0.329251,
+              0.297593,
+              0.305695
+            ],
+            "peak_traced_bytes": 321040
+          },
+          {
+            "n": 10000,
+            "engine": "segmented",
+            "median_ms": 0.343572,
+            "samples_ms": [
+              0.393196,
+              0.365154,
+              0.32895,
+              0.343572,
+              0.353597,
+              0.325865,
+              0.294558
+            ],
+            "peak_traced_bytes": 260395
+          },
+          {
+            "n": 10000,
+            "engine": "adaptive",
+            "median_ms": 0.271735,
+            "samples_ms": [
+              0.29561,
+              0.271735,
+              0.267539,
+              0.288049,
+              0.269351,
+              0.266757,
+              0.285055
+            ],
+            "peak_traced_bytes": 321560
+          },
+          {
+            "n": 100000,
+            "engine": "numpy_full",
+            "median_ms": 2.750477,
+            "samples_ms": [
+              2.608966,
+              2.840931,
+              2.691169,
+              3.439919,
+              2.844697,
+              2.670638,
+              2.750477
+            ],
+            "peak_traced_bytes": 3201022
+          },
+          {
+            "n": 100000,
+            "engine": "segmented",
+            "median_ms": 2.579592,
+            "samples_ms": [
+              2.825358,
+              2.688605,
+              2.424291,
+              2.350761,
+              2.385393,
+              2.579592,
+              2.604189
+            ],
+            "peak_traced_bytes": 1700344
+          },
+          {
+            "n": 100000,
+            "engine": "adaptive",
+            "median_ms": 2.555115,
+            "samples_ms": [
+              3.28289,
+              2.536048,
+              9.753377,
+              2.555115,
+              2.552892,
+              2.505531,
+              2.587755
+            ],
+            "peak_traced_bytes": 3201560
+          },
+          {
+            "n": 1000000,
+            "engine": "numpy_full",
+            "median_ms": 25.267495,
+            "samples_ms": [
+              24.929232,
+              24.598579,
+              25.267495,
+              25.239915,
+              25.279684,
+              27.581242,
+              25.716865
+            ],
+            "peak_traced_bytes": 32001022
+          },
+          {
+            "n": 1000000,
+            "engine": "segmented",
+            "median_ms": 24.096882,
+            "samples_ms": [
+              25.171482,
+              24.020287,
+              24.096882,
+              24.287115,
+              24.338622,
+              23.717566,
+              24.086637
+            ],
+            "peak_traced_bytes": 16100344
+          },
+          {
+            "n": 1000000,
+            "engine": "adaptive",
+            "median_ms": 22.61841,
+            "samples_ms": [
+              24.810745,
+              22.661634,
+              22.61841,
+              22.596937,
+              21.769345,
+              21.92681,
+              23.376349
+            ],
+            "peak_traced_bytes": 28777768
+          }
+        ]
+      },
+      "cli": {
+        "plan": {
+          "iterations": 1000,
+          "block": 1000,
+          "estimated_payload_bytes": 84112,
+          "output_bytes": 16016,
+          "mode": "full"
+        },
+        "endpoint": [
+          667.0,
+          -5.19615242270663
+        ]
+      },
+      "wheel": "csu_sigma-0.2.0rc1-py3-none-any.whl",
+      "sha256": "3ab360d8b66594405378f11a95bafc90a003a949336caadee9e002e4077a53f0",
+      "repeat_build_identical": true
+    },
+    {
+      "python": "3.13.5",
+      "tests_passed": 21,
+      "mutations": [
+        {
+          "mutant": "budget_off_by_one",
+          "killed": true
+        },
+        {
+          "mutant": "drop_carry",
+          "killed": true
+        },
+        {
+          "mutant": "accept_boolean",
+          "killed": true
+        },
+        {
+          "mutant": "allow_missing_seed",
+          "killed": true
+        }
+      ],
+      "coverage": {
+        "covered_lines": 69,
+        "num_statements": 77,
+        "percent_covered": 91.2621359223301,
+        "percent_covered_display": "91",
+        "missing_lines": 8,
+        "excluded_lines": 0,
+        "num_branches": 26,
+        "num_partial_branches": 1,
+        "covered_branches": 25,
+        "missing_branches": 1
+      },
+      "list_benchmark": {
+        "python": "3.13.5",
+        "numpy": "2.2.6",
+        "machine": "x86_64",
+        "scope": "same seeded list outputs; tracemalloc is not RSS",
+        "rows": [
+          {
+            "steps": 100,
+            "samples_ms": {
+              "reference": [
+                0.566402,
+                0.436079,
+                0.459052,
+                0.428627,
+                0.458902
+              ],
+              "vectorized": [
+                0.059448,
+                0.023785,
+                0.021402,
+                0.018668,
+                0.01996
+              ]
+            },
+            "median_ms": {
+              "reference": 0.458902,
+              "vectorized": 0.021402
+            },
+            "speedup": 21.442014764975234,
+            "tracemalloc_peak_bytes": {
+              "reference": 8721,
+              "vectorized": 7110
+            }
+          },
+          {
+            "steps": 10000,
+            "samples_ms": {
+              "reference": [
+                45.637249,
+                47.554329,
+                44.622831,
+                45.028003,
+                56.260101
+              ],
+              "vectorized": [
+                0.406885,
+                0.408838,
+                0.428597,
+                0.334828,
+                0.45768
+              ]
+            },
+            "median_ms": {
+              "reference": 45.637249,
+              "vectorized": 0.408838
+            },
+            "speedup": 111.62672990279768,
+            "tracemalloc_peak_bytes": {
+              "reference": 652593,
+              "vectorized": 878310
+            }
+          },
+          {
+            "steps": 100000,
+            "samples_ms": {
+              "reference": [
+                463.525108,
+                456.484454,
+                477.949257,
+                446.487402,
+                456.007426
+              ],
+              "vectorized": [
+                4.387022,
+                3.965606,
+                4.327033,
+                3.649606,
+                3.459493
+              ]
+            },
+            "median_ms": {
+              "reference": 456.484454,
+              "vectorized": 3.965606
+            },
+            "speedup": 115.11089452658686,
+            "tracemalloc_peak_bytes": {
+              "reference": 6404209,
+              "vectorized": 8798310
+            }
+          }
+        ]
+      },
+      "array_benchmark": {
+        "numpy": "2.2.6",
+        "python": "3.13.5",
+        "rows": [
+          {
+            "n": 10000,
+            "engine": "numpy_full",
+            "median_ms": 0.311833,
+            "samples_ms": [
+              0.381217,
+              0.317071,
+              0.302379,
+              0.317822,
+              0.296771,
+              0.294878,
+              0.311833
+            ],
+            "peak_traced_bytes": 321142
+          },
+          {
+            "n": 10000,
+            "engine": "segmented",
+            "median_ms": 0.285395,
+            "samples_ms": [
+              0.334367,
+              0.308028,
+              0.285395,
+              0.284423,
+              0.281348,
+              0.300126,
+              0.284303
+            ],
+            "peak_traced_bytes": 260446
+          },
+          {
+            "n": 10000,
+            "engine": "adaptive",
+            "median_ms": 0.290622,
+            "samples_ms": [
+              0.304112,
+              0.301118,
+              0.290622,
+              0.289821,
+              0.306997,
+              0.290021,
+              0.287878
+            ],
+            "peak_traced_bytes": 321560
+          },
+          {
+            "n": 100000,
+            "engine": "numpy_full",
+            "median_ms": 2.97307,
+            "samples_ms": [
+              2.900883,
+              3.019449,
+              3.036594,
+              2.97307,
+              2.970807,
+              2.95953,
+              2.975825
+            ],
+            "peak_traced_bytes": 3201022
+          },
+          {
+            "n": 100000,
+            "engine": "segmented",
+            "median_ms": 2.365016,
+            "samples_ms": [
+              2.669779,
+              2.352708,
+              2.398166,
+              2.365016,
+              2.456162,
+              2.349363,
+              2.312498
+            ],
+            "peak_traced_bytes": 1700395
+          },
+          {
+            "n": 100000,
+            "engine": "adaptive",
+            "median_ms": 2.478465,
+            "samples_ms": [
+              2.637491,
+              2.626885,
+              2.505525,
+              2.478465,
+              2.443954,
+              2.445927,
+              2.435301
+            ],
+            "peak_traced_bytes": 3201560
+          },
+          {
+            "n": 1000000,
+            "engine": "numpy_full",
+            "median_ms": 24.484551,
+            "samples_ms": [
+              24.484551,
+              23.872822,
+              24.873479,
+              25.123861,
+              24.697668,
+              24.108912,
+              24.213818
+            ],
+            "peak_traced_bytes": 32000920
+          },
+          {
+            "n": 1000000,
+            "engine": "segmented",
+            "median_ms": 27.182032,
+            "samples_ms": [
+              26.465877,
+              27.182032,
+              26.129897,
+              27.769555,
+              26.937788,
+              27.432544,
+              39.796886
+            ],
+            "peak_traced_bytes": 16100395
+          },
+          {
+            "n": 1000000,
+            "engine": "adaptive",
+            "median_ms": 22.394934,
+            "samples_ms": [
+              23.877389,
+              22.394934,
+              21.485062,
+              22.442736,
+              22.133927,
+              22.669873,
+              22.332341
+            ],
+            "peak_traced_bytes": 28777768
+          }
+        ]
+      },
+      "cli": {
+        "plan": {
+          "iterations": 1000,
+          "block": 1000,
+          "estimated_payload_bytes": 84112,
+          "output_bytes": 16016,
+          "mode": "full"
+        },
+        "endpoint": [
+          667.0,
+          -5.19615242270663
+        ]
+      },
+      "wheel": "csu_sigma-0.2.0rc1-py3-none-any.whl",
+      "sha256": "3ab360d8b66594405378f11a95bafc90a003a949336caadee9e002e4077a53f0",
+      "repeat_build_identical": true
+    }
+  ]
+}
