@@ -25,6 +25,10 @@ with http.server.ThreadingHTTPServer(("127.0.0.1",0),functools.partial(Quiet,dir
                     assert p.locator("#count").inner_text()=="0 / 80"
                     p.locator("#search").fill("")
                     assert p.locator("#count").inner_text()=="80 / 80"
+                if path=="evidence.html":
+                    assert "NumPy 2.2.6" in p.locator("main").inner_text()
+                    assert "NumPy 2.5.5" in p.locator("main").inner_text()
+                    assert p.locator("table tbody tr").count() == 3
                 if path=="topology.html":
                     assert p.locator(".route").count()==10
                     assert p.locator(".network-node").count()==80
@@ -37,6 +41,8 @@ with http.server.ThreadingHTTPServer(("127.0.0.1",0),functools.partial(Quiet,dir
             assert not errors,errors
             p.close()
         p=browser.new_page()
+        errors=[]
+        p.on("pageerror",lambda err:errors.append(str(err)))
         for f in sorted((site/"projects").glob("*.html")):
             assert p.goto(base+"/projects/"+f.name).status==200
             assert p.locator("h1").count()==1
@@ -45,6 +51,7 @@ with http.server.ThreadingHTTPServer(("127.0.0.1",0),functools.partial(Quiet,dir
             assert p.locator('meta[property="og:description"]').get_attribute('content')
             assert p.locator('meta[name="twitter:card"]').get_attribute('content')=='summary'
         assert len(list((site/"projects").glob("*.html")))==80
+        assert not errors, errors
         browser.close()
     server.shutdown()
 print(json.dumps({"viewport_checks":results,"dossiers":80,"status":"PASS"},indent=2))

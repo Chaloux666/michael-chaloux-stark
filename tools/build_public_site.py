@@ -40,7 +40,7 @@ def build():
         (OUT/"graphics").mkdir(exist_ok=True)
         shutil.copyfile(g,OUT/"graphics"/f"{i}.svg")
         body+=f'<h2>Conceptual diagram / Schéma</h2><img src="../graphics/{i}.svg" alt="Conceptual research diagram for {name}">'
-        body+=f'<h2>Reproduction command (when applicable)</h2><pre>{e(r.get("command","Not specified"))}</pre><p><a href="https://github.com/Chaloux666/michael-chaloux-stark/blob/main/research/gallery/projects/{i}.md">Full source dossier (available after integration)</a></p>'
+        body+=f'<h2>Reproduction command (when applicable)</h2><pre>{e(r.get("command","Not specified"))}</pre><p><a href="https://github.com/Chaloux666/michael-chaloux-stark/blob/main/research/gallery/projects/{i}.md">Full source dossier</a></p>'
         write(f"projects/{i}.html",page(r["name"],r["scope"],body,prefix="../"))
     search='<label for="search">Search dossiers / Rechercher</label><input id="search" type="search"><p id="count" aria-live="polite">80 / 80</p><div class="grid" id="entries">'+''.join(cards)+'</div><script src="search.js"></script>'
     write("search.js","const q=document.querySelector('#search');q.addEventListener('input',()=>{let n=0;for(const c of document.querySelectorAll('.entry')){const yes=c.textContent.toLowerCase().includes(q.value.toLowerCase());c.hidden=!yes;if(yes)n++;}document.querySelector('#count').textContent=n+' / 80';});")
@@ -53,7 +53,7 @@ def build():
     body+="</tbody></table><p>Views, clones, external adoption: unavailable / non disponibles. No tracking code.</p>"
     write("visibility.html",page("Visibility / Visibilité","Dated GitHub public metrics.",body))
     data=json.loads((ROOT/"publication/sigma-evidence.json").read_text())
-    body=nav+"<h1>Evidence / Preuves</h1><p>One million array-output steps, Python 3.12 / NumPy 2.2.6, single CI runner; seven repetitions. Traced allocations are not RSS.</p><table><thead><tr><th>Engine</th><th>Median ms</th><th>Traced bytes</th></tr></thead><tbody>"
+    body=nav+"<h1>Evidence / Preuves</h1><p>Historical benchmark on Python 3.12 and NumPy 2.2.6. One runner measured one million array-output steps seven times. Allocation tracing excludes some process memory.</p><p>The <a href='https://github.com/Chaloux666/SIGMA/blob/31332baa461716e58cb4cf365bf301613a5eea6d/requirements.txt'>December 11 SDK</a> uses NumPy 2.5.5. The timings below belong to the earlier environment.</p><table><thead><tr><th>Engine</th><th>Median ms</th><th>Traced bytes</th></tr></thead><tbody>"
     for r in data["rows"]:body+=f'<tr><td>{e(r["engine"])}</td><td>{r["ms"]}</td><td>{r["bytes"]}</td></tr>'
     body+='</tbody></table><p><a href="'+e(data["source"])+'">Exact CI source</a> · <a href="sigma-evidence.json">Raw table</a>. No universal performance claim.</p>'
     write("evidence.html",page("Evidence / Preuves","Reproducible public SIGMA benchmark results.",body))

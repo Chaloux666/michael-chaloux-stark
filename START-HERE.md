@@ -10,7 +10,7 @@ New here? Choose one question and reproduce one result before exploring the full
 |---|---|---|
 | Can signed dependencies avoid overestimated error bounds? | [Research studies](research/studies/README.md) | Scoped exact comparisons, not general nonlinear guarantees |
 | Can a bounded algorithm preserve its output during transformation? | [Reference experiments](lab/publication_references.py) | Scalar rational certificates, reversible integer residuals and finite composition |
-| What does a fractal dimension calculation actually establish? | [SIGMA-FRACTAL candidate](https://github.com/Chaloux666/SIGMA-FRACTAL/tree/5a8d3793f3851a615eeb36cdf926ebc129385219) | Exact finite Sierpiński carpet, distinct from angular walks |
+| What does a fractal dimension calculation actually establish? | [SIGMA-FRACTAL reference](https://github.com/Chaloux666/SIGMA-FRACTAL/tree/6674c0524420cca4620a8714f4d0920a2fb3410c#reproduce) | Exact finite Sierpiński carpet, distinct from angular walks |
 
 ```bash
 git clone https://github.com/Chaloux666/michael-chaloux-stark.git
@@ -33,6 +33,6 @@ Commencez par une question scientifique et une expérience falsifiable. Les 80 f
 
 ## Other public repositories
 
-[SIGMA](https://github.com/Chaloux666/SIGMA) — seeded angular random walks and array-payload budgets. [SIGMA-FRACTAL](https://github.com/Chaloux666/SIGMA-FRACTAL) — finite fractal geometry reference candidate. [cosmic-repo](https://github.com/Chaloux666/cosmic-repo) — historical documentation only.
+[SIGMA](https://github.com/Chaloux666/SIGMA) — seeded angular random walks and array-payload budgets. [SIGMA-FRACTAL](https://github.com/Chaloux666/SIGMA-FRACTAL) — finite fractal geometry reference. [cosmic-repo](https://github.com/Chaloux666/cosmic-repo) — historical documentation only.
 
 Cite the exact revision using [CITATION.cff](CITATION.cff). See [rights](RIGHTS.md) before redistribution. Public visibility does not imply an open-source license. No institutional partnership or peer-review endorsement is asserted.

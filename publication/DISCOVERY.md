@@ -8,7 +8,7 @@ Baseline 2026-12-08: four public repositories, two stars total, zero forks, zero
 |---|---|---|
 | michael-chaloux-stark | Independent computational research: exact arithmetic, computational geometry, formal verification and reproducible experiments. | reproducible-research, computational-geometry, formal-verification, exact-arithmetic, scientific-computing, python |
 | SIGMA | Seeded planar angular random walks with bounded array-payload planning and reproducible NumPy experiments. | random-walk, numpy, python, scientific-computing, reproducible-research |
-| SIGMA-FRACTAL | Finite Sierpiński carpet geometry, exact box counts and bounded Python reference experiments (candidate branch). | fractals, sierpinski-carpet, computational-geometry, python, mathematics |
+| SIGMA-FRACTAL | Finite Sierpiński carpet geometry, exact box counts and bounded Python reference experiments. | fractals, sierpinski-carpet, computational-geometry, python, mathematics |
 | cosmic-repo | Historical FRACTAL_HYBRIDE documentary archive; MIT-licensed original document. | research-archive, documentation |
 
 Keep ROOT private. Pin the lab, SIGMA and SIGMA-FRACTAL on the profile. Do not claim an open-source license for repositories without an explicit grant. Enable Pages only after the existing [publication gate](PUBLICATION-GATE.md), then verify the actual URL and set homepage/social preview. Do not announce a DOI or package release that does not exist.
