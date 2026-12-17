@@ -1,0 +1,17 @@
+{
+  "title": "CSU–Omega Research Lab: public research reference",
+  "upload_type": "software",
+  "description": "Experimental public reference software and research dossiers; cite the exact qualified commit. Not a claim of independent validation of all research entries.",
+  "creators": [
+    {
+      "name": "Chaloux, Michael"
+    }
+  ],
+  "keywords": [
+    "reproducible research",
+    "formal verification",
+    "computational geometry",
+    "adaptive computing"
+  ],
+  "notes": "Draft metadata only. Owner must confirm license, authorship, version and publication before submission."
+}

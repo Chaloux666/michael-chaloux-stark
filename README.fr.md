@@ -2,7 +2,7 @@
 
 ![Bannière CSU Omega](assets/csu-omega-banner.svg)
 
-[English](README.md) · [Atlas des projets](research/PROJECTS.md) · [Résultats et limites](research/EVIDENCE.md) · [Contribuer](CONTRIBUTING.md)
+[Commencer ici](START-HERE.md) · [English](README.md) · [Atlas des projets](research/PROJECTS.md) · [Résultats et limites](research/EVIDENCE.md) · [Contribuer](CONTRIBUTING.md)
 
 ## Michael Chaloux Stark × ChatGPT — coévolution humain–IA
 
