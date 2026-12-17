@@ -14,3 +14,5 @@ Local source SHA256 f43a104fa432b28619c8298073ec82d2c179f839b1087e58796c8e7aec4b
 Local raw JSON SHA256 48b4dfc2da16653754690c1ae1eaf60dd34ce6778302807ca161c0b149a25add
 
 Decision: do not market speed superiority. Reposition the current pilot as a transparent exactness/reference harness; investigate certificate reuse, repeated query amortization or dependency-constrained use cases against strong baselines. Independent replication and realistic datasets remain open. No production or commercial readiness claim.
+
+[Reproducible follow-up on thin rectangles](SPATIAL-REPLAY.md)
