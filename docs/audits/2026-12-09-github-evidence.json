@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-09",
+  "repository": "Chaloux666/michael-chaloux-stark",
+  "scope": "GitHub API observations before this evidence commit; no local test execution or independent review implied.",
+  "main": {
+    "sha": "33da64746ca40d89618721b11e052359327c4650",
+    "protected_reported": false,
+    "required_status_checks_reported": []
+  },
+  "open_pr_numbers": [
+    11,
+    10,
+    9,
+    8,
+    6,
+    5
+  ],
+  "draft_pr_numbers": [
+    11,
+    8,
+    6
+  ],
+  "audit_baseline": {
+    "pr": 11,
+    "head_sha": "1e2f134b7bdfe3b69e661112ad0f61ace07659e8",
+    "successful_run_ids": [
+      48205121456,
+      48205121178,
+      48205081439,
+      48205081451
+    ]
+  },
+  "security_candidate": {
+    "pr": 9,
+    "head_sha": "f86fafa4352527305bc56d420129dfd066d07fe8",
+    "successful_run_ids": [
+      48153528319,
+      48153528365,
+      48153482935,
+      48153483149
+    ],
+    "submitted_reviews": 0,
+    "merge_authorized_by_this_record": false
+  },
+  "qualification_gates": [
+    "Review exact PR #9 head and pinned Actions policy before integration.",
+    "PR #8 targets the PR #6 branch, not main; qualify parent before child and rerun on rebased heads.",
+    "Check publication rights, citations, 80-dossier inventory, link and real-browser evidence; a successful build does not demonstrate GitHub Pages deployment."
+  ],
+  "global_gate": "Require current exact-head CI, independent review, applicable branch protection/ruleset verification and source/provenance review. No automatic merge. Recheck CI after this evidence commit; prior runs do not attest the new head.",
+  "source_urls": {
+    "main": "https://api.github.com/repos/Chaloux666/michael-chaloux-stark/branches/main",
+    "pulls": "https://github.com/Chaloux666/michael-chaloux-stark/pulls",
+    "actions": "https://github.com/Chaloux666/michael-chaloux-stark/actions"
+  }
+}

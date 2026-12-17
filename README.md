@@ -137,3 +137,5 @@ We welcome counterexamples, stronger baselines, independent reproductions and pr
 
 **Human attribution:** Michael Chaloux Stark — CSU–Ω / PRC-Ω. **AI assistance:** ChatGPT (OpenAI), including GPT-6.2 for this revision. [Contribution disclosure](research/COEVOLUTION.md).  
 **Rights:** publication does not establish a general software or document license. No new license is declared by this revision; existing rights and third-party terms remain applicable. See [RIGHTS.md](RIGHTS.md).
+
+[Qualification history and reproducibility checks](docs/audits/README.md)
