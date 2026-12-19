@@ -20,8 +20,11 @@ jobs:
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
         with:
           persist-credentials: false
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: "3.12"
       - run: |
           python3 -m pip install --only-binary=:all: --require-hashes -r ci-pip.lock
-          python3 -m pip install playwright==1.66.0
+          python3 -m pip install --only-binary=:all: --require-hashes -r ci-browser-linux-x64.lock
       - run: python3 -m playwright install --with-deps chromium
       - run: python3 tools/browser_smoke.py
