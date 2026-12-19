@@ -46,6 +46,10 @@ The current campaign expands signed affine error propagation, modular polynomial
 
 ## Research gallery — 80 individual dossiers
 
+[Research topology generator](tools/research_topology.py) — ten scientific reading routes across the entire gallery, exact shared-demo label relations, and a machine-readable graph in the generated site preview. These are editorial connections, not verified runtime dependencies.
+
+[Publication readiness — all 80 dossiers](publication/READINESS.md) · [Three new bounded reference experiments](lab/publication_references.py). These are reference candidates, not releases of historical private implementations.
+
 [Explore every project page and graphic](research/gallery/README.md) · [Interactive gallery (HTML)](docs/gallery.html) · [Eight new research tracks](research/gallery/FRONTIERS.md)
 
 Each dossier includes a research question, mechanism, visual pipeline, evidence status, falsification experiment and limitations. Twenty flagship entries, 52 expansion entries and eight additional historical research tracks overlap; they are not 80 independent inventions.
@@ -123,7 +127,7 @@ The Riemann hypothesis is not proved here. The quantum examples are classical mo
 | Repository | Contents |
 |---|---|
 | [SIGMA](https://github.com/Chaloux666/SIGMA) | Angular random-walk SDK and [release candidate qualification](docs/sigma-qualification.html) |
-| [SIGMA-FRACTAL](https://github.com/Chaloux666/SIGMA-FRACTAL) | Historical geometric research entry |
+| [SIGMA-FRACTAL](https://github.com/Chaloux666/SIGMA-FRACTAL) | Executable Sierpiński carpet with exact aligned box counts |
 | [cosmic-repo](https://github.com/Chaloux666/cosmic-repo) | Historical documentary repository |
 | [Quantum-Fractal 12D / Photonic Processor](Architecture%20Quantum-Fractale%2012D%20et%20Processeur%20Photonique.pdf) | Original historical PDF; not a validated physical processor |
 

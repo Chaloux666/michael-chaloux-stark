@@ -1,0 +1,20 @@
+{
+  "source": "https://github.com/Chaloux666/SIGMA/actions/runs/48130382929",
+  "rows": [
+    {
+      "engine": "NumPy full",
+      "ms": 31.11504,
+      "bytes": 32001022
+    },
+    {
+      "engine": "SIGMA segmented",
+      "ms": 30.770208,
+      "bytes": 16100395
+    },
+    {
+      "engine": "SIGMA adaptive",
+      "ms": 27.184691,
+      "bytes": 28777768
+    }
+  ]
+}
