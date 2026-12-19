@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/csu-omega-banner.svg" alt="CSU Omega Research Lab — geometry, computation, proof" width="100%">
+<img src="assets/research-cover.svg" alt="CSU–Ω Research Lab — Géométrie · calcul · vérification" width="100%">
 
 # Michael Chaloux Stark · CSU–Ω Research Lab
 
