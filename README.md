@@ -14,6 +14,8 @@ Independent research in auditable computational architectures.
 
 </div>
 
+[CI evidence receipt](research/CI-RECEIPTS.md) — distinguish missing test evidence, environment drift, and a recorded failure.
+
 ## Human × AI — coevolution through evidence
 
 Michael Chaloux Stark, human research architect, and ChatGPT (OpenAI), AI research assistant, collaborate on formalization, code, experiments and iterative critique. The research question is whether a structured human–AI workflow can improve its methods without losing verifiable invariants. Each cycle preserves hypotheses, counterexamples, resource budgets and evidence in external artifacts.

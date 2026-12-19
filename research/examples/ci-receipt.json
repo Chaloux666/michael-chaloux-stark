@@ -1,0 +1,13 @@
+{
+  "schema": "ci-receipt-input/1",
+  "expected": {
+    "commit": "1111111111111111111111111111111111111111",
+    "environment": {"python": "3.12", "runner": "linux-x86_64"}
+  },
+  "run": {
+    "commit": "1111111111111111111111111111111111111111",
+    "job": "failure",
+    "environment": null,
+    "tests": null
+  }
+}
