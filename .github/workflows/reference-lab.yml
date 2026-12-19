@@ -15,7 +15,21 @@ jobs:
           persist-credentials: false
       - run: python3 -m lab.workflow_security
       - run: python3 --version
-      - run: python3 -m unittest discover -s tests -v
+      - name: Run Python unittest suite and record counts
+        id: unit_tests
+        run: python3 -m lab.ci_receipt_unittest collect "$RUNNER_TEMP/unittest-counts.json"
+      - name: Classify Python unittest evidence
+        if: ${{ !cancelled() }}
+        env:
+          UNITTEST_OUTCOME: ${{ steps.unit_tests.outcome }}
+        run: python3 -m lab.ci_receipt_unittest render "$RUNNER_TEMP/unittest-counts.json" > "$RUNNER_TEMP/unittest-receipt.json"
+      - name: Retain the unittest receipt
+        if: ${{ !cancelled() }}
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+        with:
+          name: reference-unittest-receipt
+          path: ${{ runner.temp }}/unittest-receipt.json
+          if-no-files-found: warn
       - run: python3 lab/reference.py
       - run: python3 -m json.tool research/projects.json > /dev/null
       - run: python3 -m lab.experiments
