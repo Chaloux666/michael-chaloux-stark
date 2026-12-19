@@ -21,12 +21,32 @@ unexpected=sorted(set(actual)-set(expected))
 if unexpected:
     errors.append("unexpected dossier IDs: "+",".join(unexpected))
 
-link_re=re.compile(r"!?\[[^\]]*\]\(([^)]+)\)")
+link_re=re.compile(r"!?\[[^\]]*\]\(([^)\r\n]*)\)")
+def markdown_prose(text: str) -> str:
+    """Remove common fenced and inline code before checking authored links."""
+    fence = None
+    lines = []
+    for line in text.splitlines():
+        match = re.match(r"^ {0,3}(`{3,}|~{3,})(.*)$", line)
+        if fence is not None:
+            if match and match[1][0] == fence[0] and len(match[1]) >= len(fence) and not match[2].strip():
+                fence = None
+            continue
+        if match and (match[1][0] == "~" or "`" not in match[2]):
+            fence = match[1]
+            continue
+        lines.append(re.sub(r"(?<!`)(`+)(?!`)(.*?)(?<!`)\1(?!`)", "", line))
+    return "\n".join(lines)
+
 checked=0
 for p in [GALLERY/"README.md",*sorted(PROJECTS.glob("*.md"))]:
     text=p.read_text(encoding="utf-8")
-    for raw in link_re.findall(text):
-        target=raw.strip().split()[0].strip("<>").split("#",1)[0].split("?",1)[0]
+    for raw in link_re.findall(markdown_prose(text)):
+        fields=raw.strip().split()
+        if not fields or not fields[0].strip("<>"):
+            errors.append(f"empty link target: {p.relative_to(ROOT)}")
+            continue
+        target=fields[0].strip("<>").split("#",1)[0].split("?",1)[0]
         if (
             not target
             or target.startswith("#")
