@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/research-cover.svg" alt="CSU–Ω Research Lab — Géométrie · calcul · vérification" width="100%">
+<img src="assets/research-cover.svg" alt="CSU–Ω Research Lab — géométrie, calcul et vérification" width="100%">
 
 # Michael Chaloux Stark · CSU–Ω Research Lab
 
@@ -10,9 +10,7 @@
 
 Independent research in auditable computational architectures.
 
-[Start here — one experiment](START-HERE.md) · [Research atlas](research/PROJECTS.md) · [Evidence & benchmarks](research/EVIDENCE.md) · [Run the lab](#reproduce-in-60-seconds) · [Research collaboration](CONTRIBUTING.md) · [Français](README.fr.md)
-
-![Research stage](https://img.shields.io/badge/stage-experimental-amber) ![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB) ![Reproducibility](https://img.shields.io/badge/method-reproducible-087E8B)
+[Try one example](#reproduce-in-60-seconds) · [See the evidence](research/EVIDENCE.md) · [Lire en français](README.fr.md)
 
 </div>
 
