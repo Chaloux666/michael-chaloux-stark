@@ -15,12 +15,12 @@ New here? Choose one question and reproduce one result before exploring the full
 ```bash
 git clone https://github.com/Chaloux666/michael-chaloux-stark.git
 cd michael-chaloux-stark
-git checkout publication/public-research-fabric-20261208
+git checkout --detach 9c19f32910a2c403e4463912839b901646b5e260
 python -m lab.publication_references
 python -m unittest discover -s tests -p test_publication_references.py -v
 ```
 
-This public candidate branch is still under review. Record the exact commit before reproducing. Inspect code before running it. The reference uses Python standard library only; this command does not recover the private historical engines.
+This public candidate branch is still under review. The commands above pin the audited preview; later branch changes need their own receipt. Inspect code before running it. The reference uses Python standard library only; this command does not recover the private historical engines.
 
 ## En français
 
