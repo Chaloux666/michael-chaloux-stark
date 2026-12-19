@@ -2,7 +2,7 @@ cff-version: 1.2.0
 message: "If you use this research, please cite the exact commit and evidence."
 title: "CSU–Omega Research Lab"
 authors:
-  - family-names: Chaloux
+  - family-names: "Chaloux Stark"
     given-names: Michael
 repository-code: "https://github.com/Chaloux666/michael-chaloux-stark"
 type: software

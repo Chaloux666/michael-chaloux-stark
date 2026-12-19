@@ -62,3 +62,7 @@ Attribution humaine : Michael Chaloux Stark — PRC-Ω / CSU Lab. Assistance IA 
 ## Recherches et obligations actuelles
 
 [Trois nouvelles études reproductibles](research/studies/README.md) · [Registre ROOT des corrections et publications](research/maintenance/README.md). Le nouveau banc couvre les graphes affines signés, la grille de Newton modulaire et IAAFT. L'audit structurel porte sur tous les fichiers suivis. Les obligations historiques ouvertes restent visibles.
+
+### Relire la vitrine sans la publier
+
+La vitrine est une candidate de publication distincte du dépôt privé. Les **80 dossiers** n’équivalent ni à 80 inventions indépendantes ni à 80 résultats reproduits. Pour examiner la version candidate, commencez par les [conditions de publication](publication/PUBLICATION-GATE.md) et [l’état des vérifications](publication/READINESS.md). Chaque modification du générateur exige un nouveau contrôle de la vitrine produite.

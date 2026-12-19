@@ -6,7 +6,7 @@ G=ROOT/"research/gallery"
 OUT=ROOT/"_site"
 def e(x):return html.escape(str(x),quote=True)
 def page(title,description,body,lang="en",prefix=""):
-    return f'<!doctype html><html lang="{lang}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>{e(title)}</title><meta name="description" content="{e(description)}"><meta property="og:type" content="website"><meta property="og:site_name" content="CSU–Ω Research Lab"><meta property="og:title" content="{e(title)}"><meta property="og:description" content="{e(description)}"><meta name="twitter:card" content="summary"><meta name="twitter:title" content="{e(title)}"><meta name="twitter:description" content="{e(description)}"><link rel="stylesheet" href="{prefix}style.css"></head><body><main>{body}<footer>CSU–Ω Research Lab · Experimental research · <a href="https://github.com/Chaloux666/michael-chaloux-stark">Public source</a></footer></main></body></html>'
+    return f'<!doctype html><html lang="{lang}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>{e(title)}</title><meta name="description" content="{e(description)}"><meta property="og:type" content="website"><meta property="og:site_name" content="CSU–Ω Research Lab"><meta property="og:title" content="{e(title)}"><meta property="og:description" content="{e(description)}"><meta name="twitter:card" content="summary"><meta name="twitter:title" content="{e(title)}"><meta name="twitter:description" content="{e(description)}"><link rel="stylesheet" href="{prefix}style.css"></head><body><main>{body}<footer>Research direction / Direction de recherche: Michael Chaloux Stark · AI assistance / Assistance IA: ChatGPT (OpenAI) · Experimental research · <a href="https://github.com/Chaloux666/michael-chaloux-stark">Public source</a></footer></main></body></html>'
 def write(path,content):
     p=OUT/path;p.parent.mkdir(parents=True,exist_ok=True);p.write_text(content,encoding="utf-8")
 def build():
@@ -60,4 +60,16 @@ def build():
     shutil.copyfile(ROOT/"publication/sigma-evidence.json",OUT/"sigma-evidence.json")
     write(".nojekyll","")
     write("SHA256SUMS","\n".join(f"{hashlib.sha256(p.read_bytes()).hexdigest()}  {p.relative_to(OUT).as_posix()}" for p in sorted(OUT.rglob("*")) if p.is_file())+"\n")
-if __name__=="__main__":build()
+def verify_credit(out=OUT):
+    pages=sorted(out.rglob("*.html"))
+    if not pages:
+        raise ValueError("no generated HTML")
+    for path in pages:
+        rendered=path.read_text(encoding="utf-8")
+        if ("Direction de recherche: Michael Chaloux Stark" not in rendered
+            or "Assistance IA: ChatGPT (OpenAI)" not in rendered):
+            raise ValueError(f"missing full attribution: {path.relative_to(out)}")
+
+if __name__=="__main__":
+    build()
+    verify_credit()

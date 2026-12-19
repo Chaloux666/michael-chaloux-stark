@@ -96,3 +96,9 @@ F10 has no command in this laboratory but has two separate public repositories. 
 - [SIGMA-FRACTAL](https://github.com/Chaloux666/SIGMA-FRACTAL/tree/5a8d3793f3851a615eeb36cdf926ebc129385219) — qualification [48191287550](https://github.com/Chaloux666/SIGMA-FRACTAL/actions/runs/48191287550), finite Sierpiński carpet reference; distinct from SIGMA angular walk.
 
 Q51 and Q52 remain documentary only until the original operating environment and integration hub are recovered. The remaining research frontiers are not released as complete software simply by supplying a demonstration. This index does not grant redistribution rights.
+
+## Review checkpoint · 2026-12-19
+
+This branch is a publication candidate, not a release. The generated site must preserve the full credit **Michael Chaloux Stark** and disclose **ChatGPT (OpenAI)** assistance separately. Repository visibility does not resolve redistribution rights.
+
+Before promoting a build: capture its exact commit and manifest; run the site build and the browser checks against that build; verify that no file or link points into a private repository; review permissions and licensing; confirm the published origin separately. Success on an earlier commit does not transfer to this revision. A convenient upstream dependency or a completed draft does not imply approval or deployment.
