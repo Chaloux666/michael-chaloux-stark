@@ -37,6 +37,24 @@ infer the cause of a failure, execute tests or repair CI. Supply normalized
 metadata from a trusted exporter and preserve the original receipt separately.
 Do not put credentials or private logs in a public fixture.
 
+## Five-minute trial for a first-time reader
+
+From a checkout of the public repository, run the first command above with
+Python 3. No token is needed. Can you explain why the example is a valid report
+but has no test verdict? Note the first step or wording that made you hesitate.
+In the second command, look for the tests that separate missing evidence from
+an observed test failure. The example is not a GitHub run.
+
+## Public reference workflow pilot
+
+The Python unittest step records its observed counts and the checked-out commit.
+A later step compares these with the workflow's expected commit and its
+Linux/Python 3 baseline. Find `reference-unittest-receipt` in the run's
+artifacts. The receipt covers only that unittest step, not the workflow or
+the browser and research checks. The baseline does not pin every dependency
+or attest the origin of input. No receipt (for example, if GitHub never
+starts a runner) is not proof of either a test pass or a test failure.
+
 Research direction and ownership attribution: Michael Chaloux Stark.
 Implementation assistance: ChatGPT / OpenAI. The files of this example only
-are covered by [the scoped MIT notice](CI-RECEIPT-LICENSE.txt).
+and its two Python pilot files are covered by [the scoped MIT notice](CI-RECEIPT-LICENSE.txt).
